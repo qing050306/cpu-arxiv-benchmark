@@ -1,0 +1,63 @@
+{
+  "status": "passed",
+  "validation_utc_date": "2026-11-04",
+  "environment": {
+    "method": "Fresh Conda environment created from environments/win-64.lock.txt; ordinary wheel install.",
+    "lock_sha256": "88bd06d06cb97dad54d333260ec234abe868269d01cbd71c03b8c6598f2dde32",
+    "python": "3.9.23",
+    "platform": "Windows",
+    "machine": "AMD64",
+    "logical_cpus": 20,
+    "packages": {
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scipy": "1.13.1",
+      "scikit-learn": "1.6.1",
+      "networkx": "3.2.1",
+      "threadpoolctl": "3.6.0",
+      "matplotlib": "3.9.4"
+    }
+  },
+  "unit_tests": {
+    "passed": 14,
+    "total": 14,
+    "command": "python -X utf8 -m unittest discover -s tests -v"
+  },
+  "official_download": {
+    "six_raw_sha256_verified": true,
+    "raw_sha256": {
+      "node-feat.csv.gz": "60a844c7aff2f129335d34da2f6b9271bd1cac03aff8c70c229e6f0d13624718",
+      "node-label.csv.gz": "b06e7cf75d909de66ce49bc4188a6dc525224f85dd6dcb36137de3d9321830d1",
+      "node_year.csv.gz": "fb97e19d6003deb09197f6df6b10ea1ab86ee49d98885836c3c857ab58d897f3",
+      "edge.csv.gz": "47629e986116407d27eff4c9d2e923f06bf5da5c85cbae93b660f530bc9355df",
+      "num-node-list.csv.gz": "9aa60a342efd209408933ace51e6b0a814e81c2894a993c44f9b173e477e2e82",
+      "num-edge-list.csv.gz": "430f1e00ae204bbb3208c5f494ab70170e9f2995fd3548d1754a74a8f59250d1"
+    }
+  },
+  "synthetic_integration": {
+    "completed_trials": 9,
+    "supervised_fits": 8,
+    "checks_passed": 72,
+    "checks_total": 72,
+    "resume_executed": 0,
+    "resume_skipped": 9
+  },
+  "full_integration": {
+    "completed_trials": 102,
+    "supervised_fits": 101,
+    "graph_runs": 1,
+    "wall_seconds": 2610.7351272,
+    "fit_seconds_total": 2383.7532034000005,
+    "integrity_checks_passed": 898,
+    "integrity_checks_total": 898,
+    "historical_comparison_passed_trials": 102,
+    "historical_comparison_total_trials": 102,
+    "documented_exact_probability_ties": 1,
+    "strict_reference_checks_passed": 1449,
+    "strict_reference_checks_total": 1453,
+    "resume_executed": 0,
+    "resume_skipped": 102
+  },
+  "cloud_ci": "Historical summary of local validation only; remote runs are reported by the repository workflow.",
+  "timing_note": "The report retains original classroom timings; these are fresh execution measurements."
+}

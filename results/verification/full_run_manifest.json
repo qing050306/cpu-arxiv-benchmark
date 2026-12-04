@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-11-04T07:32:01.723549+00:00",
+  "status": "complete",
+  "config_sha256": "a9fbd6855efb12a45e563c0ea2b2359a1c4c12c0a6bf54228330751d07b1fc71",
+  "code_sha256": "0bf2ba4bcae8cf424347fb517cdbb978cd287607d6ca2784a776473bb26e1c9b",
+  "plan_sha256": "5ff4a2bbb643560d0379acd0ddad2a65565183b0ae89e0147395f1513a0ccf37",
+  "profile": "full",
+  "environment": {
+    "python": "3.9.23",
+    "platform": "Windows",
+    "machine": "AMD64",
+    "logical_cpus": 20,
+    "packages": {
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scipy": "1.13.1",
+      "scikit-learn": "1.6.1",
+      "networkx": "3.2.1",
+      "threadpoolctl": "3.6.0",
+      "matplotlib": "3.9.4"
+    }
+  },
+  "planned_trials": 102,
+  "planned_supervised_fits": 101,
+  "sessions": [
+    {
+      "started_utc": "2026-11-04T07:32:01.754344+00:00",
+      "resume": false,
+      "executed_trials": 102,
+      "skipped_trials": 0,
+      "finished_utc": "2026-11-04T08:15:32.490070+00:00",
+      "wall_seconds": 2610.7351272
+    },
+    {
+      "started_utc": "2026-11-04T08:25:52.250174+00:00",
+      "resume": true,
+      "executed_trials": 0,
+      "skipped_trials": 102,
+      "finished_utc": "2026-11-04T08:25:58.736739+00:00",
+      "wall_seconds": 6.4863915
+    }
+  ],
+  "split_sha256": "50258b54e8a34bc05513923682d3f8d074a68bfbdbd58d688ffbd71f6ee86821",
+  "data_source": "Official ogbn-arxiv compressed raw CSV; SHA256 in configs/course.json"
+}

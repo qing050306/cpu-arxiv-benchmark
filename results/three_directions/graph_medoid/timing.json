@@ -1,0 +1,16 @@
+{
+  "shared_graph_s": 0.3653275,
+  "baseline_fit_s": 1.4027371,
+  "baseline_score_and_archive_check_s": 0.13318779999999997,
+  "extra_19_fit_s": 50.18421850000001,
+  "extra_19_score_s": 3.5535304000000094,
+  "formation_190_ari_s": 0.8124724000000043,
+  "selection_stat_s": 0.01745809999999892,
+  "holdout_10_ari_s": 0.026451999999991926,
+  "holdout_5_fit_s": 11.953441699999992,
+  "holdout_5_score_s": 0.8171630999999948,
+  "node_jaccard_s": 0.03498960000000295,
+  "selection_extra_s_excluding_ref_replay_and_shared_graph": 54.56767940000002,
+  "local_holdout_total_s": 12.797056799999979,
+  "wall_s_including_data_and_outputs_to_this_point": 69.5065973
+}

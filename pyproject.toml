@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cpu-arxiv-benchmark"
+version = "1.0.0"
+description = "CPU experiments for paper classification, publication-year regression and citation-graph community detection"
+readme = "README.md"
+requires-python = ">=3.9,<3.13"
+license = {text = "MIT"}
+authors = [{name = "Yiqing Li"}]
+dependencies = [
+  "numpy==1.26.4", "scipy==1.13.1", "pandas==2.2.3",
+  "scikit-learn==1.6.1", "networkx==3.2.1", "matplotlib==3.9.4",
+  "threadpoolctl==3.6.0", "joblib==1.5.1"
+]
+
+[project.scripts]
+cpu-arxiv = "cpu_arxiv.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

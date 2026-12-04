@@ -1,0 +1,24 @@
+{
+  "graph": {
+    "ordered_graph_sha256": "aede32668a1dc0a5096eef89d5c166fbfeaa630d6b7742be3a3c645daa8d17b7",
+    "selected_nodes": 30000,
+    "isolates_excluded": 10350,
+    "nodes": 19650,
+    "edges": 34406,
+    "retained_directed_edge_rows": 34675,
+    "connected_components": 1570,
+    "giant_nodes": 15088,
+    "raw_edge_rows": 1166243,
+    "self_loops": 0
+  },
+  "selection_sha256": "394c83db4ba3af3181983335ad94c790516d5a1772a0e41f612376ebbb9c980a",
+  "selected_seed": 42,
+  "candidate_seed": 17,
+  "holdout_mean_ari_to_42": 0.6772337235431343,
+  "holdout_mean_ari_to_medoid": 0.6819629703497789,
+  "holdout_mean_difference": 0.004729246806644638,
+  "holdout_candidate_better_count": 4,
+  "archived_seed42_reproduced": true,
+  "formation_pairs": 190,
+  "holdout_pairs": 10
+}

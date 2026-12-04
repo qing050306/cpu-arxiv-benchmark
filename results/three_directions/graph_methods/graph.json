@@ -1,0 +1,14 @@
+{
+  "ordered_graph_sha256": "aede32668a1dc0a5096eef89d5c166fbfeaa630d6b7742be3a3c645daa8d17b7",
+  "selected_nodes": 30000,
+  "isolates_excluded": 10350,
+  "nodes": 19650,
+  "edges": 34406,
+  "retained_directed_edge_rows": 34675,
+  "connected_components": 1570,
+  "giant_nodes": 15088,
+  "raw_edge_rows": 1166243,
+  "self_loops": 0,
+  "common_load_seconds": 0.33490339999999996,
+  "giant_edges": 31162
+}

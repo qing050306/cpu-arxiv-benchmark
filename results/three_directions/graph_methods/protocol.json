@@ -1,0 +1,68 @@
+{
+  "conditions": {
+    "louvain_base": "Original NetworkX Louvain, unit weights, gamma=1, threshold=1e-7.",
+    "label_propagation": "NetworkX asynchronous label propagation on the same unweighted graph, weight=None; exhaust generator.",
+    "louvain_triangle": "Same Louvain as baseline; training edge attribute changes to normalized triangle_weight."
+  },
+  "schedule": {
+    "42": [
+      "louvain_base",
+      "label_propagation",
+      "louvain_triangle"
+    ],
+    "43": [
+      "label_propagation",
+      "louvain_triangle",
+      "louvain_base"
+    ],
+    "44": [
+      "louvain_triangle",
+      "louvain_base",
+      "label_propagation"
+    ]
+  },
+  "edge_score": "For each existing edge, common neighbors divided by min(deg(u)-1,deg(v)-1), or zero if denominator zero. Before normalization weight=1+0.5*score. Divide by actual edge mean. Never alter adjacency.",
+  "selection": "Use the highest of the three mean unweighted full-graph Q(gamma=1) values as a structural preference among the observed settings. Retain baseline on an exact tie. Report tradeoffs with group sizes, stability, runtime and edge retention. No prediction/subject labels used.",
+  "stability": "For a single method compare seeds (42,43),(42,44),(43,44), all nodes and largest component. Separately compare each candidate with baseline for the same seed. Shared partitions are not independent replicates.",
+  "timing": "One CPU experiment at a time. Time common loading and graph verification once. In every weighted trial rebuild edge weights from adjacency and write edge attributes. Per-condition pipeline time = feature preparation + complete partitioning. An end-to-end value additionally charges the one-time common load. Post-fit scoring and I/O are excluded and scoring is timed separately.",
+  "original_baseline_sha256": {
+    "42": "7379ed38549a5660754986884ab264508492f1eb67e61d58fc42e2a969df2aea",
+    "43": "d402e01fa7ad77753bdd2b51a48818e8f2af1b10564acea6ffd6abb04ebee295",
+    "44": "9c279bfe350607eabca5c6f001b438e7070dcda23f88948a97b75198b94ab72f"
+  },
+  "recorded_before_graph_and_fits_utc": "2026-12-04T19:44:22.984398+00:00",
+  "versions": {
+    "python": "3.9.23",
+    "platform": "Windows",
+    "machine": "AMD64",
+    "logical_cpus": 20,
+    "packages": {
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scipy": "1.13.1",
+      "scikit-learn": "1.6.1",
+      "networkx": "3.2.1",
+      "threadpoolctl": "3.6.0",
+      "matplotlib": "3.9.4"
+    }
+  },
+  "threads": {
+    "openblas": {
+      "num_threads": 1,
+      "configuration": "OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=128"
+    },
+    "effective_openmp_threads": 1,
+    "pools": [
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "version": null,
+        "prefix": "vcomp"
+      }
+    ]
+  },
+  "script_sha256": "6f98087b404cec17f558dd671b3ad25cc98344c0b2fd2bb274a24fdf661b6ee2",
+  "classroom_graph_helper_sha256": "000e86f17a3b1335ade846a8986d6802d79be45d24a4eacafb7ae0abbeb4c7f4",
+  "course_config_sha256": "3d879a7eea3c49f2b86fef661dc348ed1f5f0301da841eab3e1e12e764f1a446"
+}

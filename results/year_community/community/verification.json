@@ -1,0 +1,9 @@
+{
+  "completed_partitions": 12,
+  "seed_pairs": 12,
+  "baseline_partition_matches": true,
+  "two_modularities_cross_checked_manually_per_partition": true,
+  "selected_resolution_for_common_q1": 1.0,
+  "local_memberships_sha256": "a394f9b75055a1050a524ecbf7da795d5e6c8e420befdc71297caefe5049d7d7",
+  "elapsed_including_data_and_evaluation_s": 28.2089127
+}

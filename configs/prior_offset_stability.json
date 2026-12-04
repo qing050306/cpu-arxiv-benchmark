@@ -1,0 +1,18 @@
+{
+  "frozen_utc": "2026-12-02T15:43:20Z",
+  "pool": "原课程外层35000篇训练论文",
+  "split_seeds": [42, 43, 44],
+  "reference_split_seed": 42,
+  "model_seed": 42,
+  "course_trial": "18_02_W_SQRT_s42",
+  "validation_fraction": 0.2,
+  "reference_tau": 0.02,
+  "scale": "每一划分从该划分训练所得的模型和28000篇标准化后的训练特征计算每篇前两高决策分数之差，中位数为 m_train。",
+  "rules": ["zero", "fixed_tau", "relative_tau"],
+  "reference_lambda": "reference_tau divided by median top-two score gap on original training features",
+  "adjustment": "score_c - tau * ln(training_class_count_c / 28000), with tau=lambda_ref*m_train for the relative rule",
+  "rare_classes": 10,
+  "max_lost_correct": 35,
+  "min_rare_recall_gain": 0.01,
+  "evaluation": "三个内层切分各为28000训练、7000验证。逐切分计算平方根训练权重、标准化、训练频数和十个少数类。模型始终使用原配置。仅比较固定规则；42是已参与选参的参考切分，43与44仅检验划分敏感性。来自同一35000篇的切分可以重叠。外层15000篇不计分、不选参。"
+}

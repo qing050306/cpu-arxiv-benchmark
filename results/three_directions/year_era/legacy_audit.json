@@ -1,0 +1,51 @@
+[
+  {
+    "model": "RF",
+    "thread_or_jobs": 1,
+    "validated_ids_and_years": 15000,
+    "prediction_csv_sha256": "97578d824c0655d1fcf5905dff430237da71296e0238ef8ab01ef13015b029e8",
+    "split_sha256": "50258b54e8a34bc05513923682d3f8d074a68bfbdbd58d688ffbd71f6ee86821",
+    "mean_absolute_error_recomputed": 2.381360774460036
+  },
+  {
+    "model": "RF",
+    "thread_or_jobs": 2,
+    "validated_ids_and_years": 15000,
+    "prediction_csv_sha256": "ab0f0de6d8becbe21f3ace51e9bb1df0e17076c1085603e8af15d799f97d223a",
+    "split_sha256": "50258b54e8a34bc05513923682d3f8d074a68bfbdbd58d688ffbd71f6ee86821",
+    "mean_absolute_error_recomputed": 2.381360774460036
+  },
+  {
+    "model": "RF",
+    "thread_or_jobs": 4,
+    "validated_ids_and_years": 15000,
+    "prediction_csv_sha256": "165c0a3ac88aaeb2755ee310c1a57b0f7bb6fafd1b0ca31476a723cb106b6fd2",
+    "split_sha256": "50258b54e8a34bc05513923682d3f8d074a68bfbdbd58d688ffbd71f6ee86821",
+    "mean_absolute_error_recomputed": 2.3813607744600356
+  },
+  {
+    "model": "HGBR",
+    "thread_or_jobs": 1,
+    "validated_ids_and_years": 15000,
+    "prediction_csv_sha256": "8b863e2dd50c2e3724d2f295e17fa36a0f76c6ee4d0377ac5d7c9eeb57a7a0ab",
+    "split_sha256": "50258b54e8a34bc05513923682d3f8d074a68bfbdbd58d688ffbd71f6ee86821",
+    "mean_absolute_error_recomputed": 2.353254346020259
+  },
+  {
+    "model": "HGBR",
+    "thread_or_jobs": 2,
+    "validated_ids_and_years": 15000,
+    "prediction_csv_sha256": "8b863e2dd50c2e3724d2f295e17fa36a0f76c6ee4d0377ac5d7c9eeb57a7a0ab",
+    "split_sha256": "50258b54e8a34bc05513923682d3f8d074a68bfbdbd58d688ffbd71f6ee86821",
+    "mean_absolute_error_recomputed": 2.353254346020259
+  },
+  {
+    "model": "HGBR",
+    "thread_or_jobs": 4,
+    "validated_ids_and_years": 15000,
+    "prediction_csv_sha256": "8b863e2dd50c2e3724d2f295e17fa36a0f76c6ee4d0377ac5d7c9eeb57a7a0ab",
+    "split_sha256": "50258b54e8a34bc05513923682d3f8d074a68bfbdbd58d688ffbd71f6ee86821",
+    "mean_absolute_error_recomputed": 2.353254346020259,
+    "largest_old_vs_new_prediction_difference": 0.0
+  }
+]

@@ -1,0 +1,86 @@
+{
+  "title": "发表年份回归的年代分组温和加权",
+  "written_utc": "2026-12-04T19:39:57.361849+00:00",
+  "baseline": "Step10 10_03_T4_s42，标准课堂四线程、平方损失HistGradientBoostingRegressor",
+  "hypothesis": "给较少见年代组适当提高训练样本权重，检验四组等权的MAE能否下降，以及早期估晚与最近年份误差如何交换。",
+  "factor": "仅改变拟合的sample_weight。从None到平方根逆组频数，保留平方损失及同一早停配置。权重也传入内部早停监控，实际轮数可以改变。",
+  "year_breaks": [
+    2010,
+    2015,
+    2018
+  ],
+  "groups": [
+    "≤2009",
+    "2010—2014",
+    "2015—2017",
+    "≥2018"
+  ],
+  "weight_rule": "只用内部真正用于生长树的90%样本的年份计数n_g。原始组权r_g=1/sqrt(n_g)，乘以统一常数，使生长树样本权重均值=1。内部早停样本应用生长部分确定的规则；外部验证和测试均按论文等权评价，同时单列四组等权指标。年代界线来自既有损失实验展示分组。目标年份仅在训练中计算权重，预测输入仍只有128维特征。",
+  "conditions": [
+    "none",
+    "era_sqrt"
+  ],
+  "sklearn_version": "1.6.1",
+  "model": {
+    "categorical_features": "from_dtype",
+    "early_stopping": true,
+    "interaction_cst": null,
+    "l2_regularization": 0,
+    "learning_rate": 0.05,
+    "loss": "squared_error",
+    "max_bins": 255,
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_iter": 300,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 20,
+    "monotonic_cst": null,
+    "n_iter_no_change": 20,
+    "quantile": null,
+    "random_state": 42,
+    "scoring": "loss",
+    "tol": 1e-7,
+    "validation_fraction": 0.1,
+    "verbose": 2,
+    "warm_start": false
+  },
+  "omp_threads": 4,
+  "blas_threads": 1,
+  "selection": "先在既定28,000/7,000训练/验证划分比较两方案。面向年代均衡目标，按四个年代组各自MAE的等权算术平均选择，平局保留none。另报告普通按篇MAE更低的方案。选择文件在外层评估前写入，不另试权重或界线。",
+  "test": "以35,000篇重新拟合每个固定方案，沿用课程已有15,000篇测试，与历史同论文作配对描述。已有测试结果为已知，不作为新增独立盲测。",
+  "order": {
+    "validation": [
+      [
+        "none",
+        "era_sqrt"
+      ]
+    ],
+    "test": [
+      [
+        "none",
+        "era_sqrt"
+      ],
+      [
+        "era_sqrt",
+        "none"
+      ],
+      [
+        "none",
+        "era_sqrt"
+      ]
+    ]
+  },
+  "timing": "单进程串行。fit记录模型拟合含原生早停（并同步记录真实内部划分），权重准备另记，预测同一整批五次取中位数。外层每个模型固定种子42，共跑三轮计时取均值。总时间为权重准备+拟合+一次整批预测。读取、指标、公共核验和输出不计。",
+  "metrics": [
+    "整体验证/测试的MAE、RMSE、R²、平均有符号偏差（预测−真实）、分组等权MAE",
+    "每一年代组的分母、MAE、RMSE及有符号偏差",
+    "每组权重/生长与早停分母、预测改善/变差篇数、实际迭代轮数、权重准备/训练/预测与总时间"
+  ],
+  "split_sha256": "50258b54e8a34bc05513923682d3f8d074a68bfbdbd58d688ffbd71f6ee86821",
+  "prepared_files": {
+    "split_ids.npz": "2fd207db4ffe3ef63b5db55279bfa54278ef84ce97658b2855e77f427235dc1b",
+    "X.npy": "c0b9038809f426680cbddf03e62c1bb3bb4018b1d70454ac167eb9b72e2b856d",
+    "years.npy": "af4299ca63a0ae22e17136ac57b63febb55c538d63987306c984e40de0c8441a"
+  },
+  "model_swap": "复核旧RF与HGBR在共同128维输入、同35K/15K划分、相同15K节点与真实年份上的逐篇指标，同1/2/4并行档分列。保留RF在树间并行和bootstrap、HGBR顺序提升并内部早停的模型差异。沿用历史单次拟合/预测的实测耗时。"
+}

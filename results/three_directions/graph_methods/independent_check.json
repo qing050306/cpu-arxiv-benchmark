@@ -1,0 +1,15 @@
+{
+  "source": "Original directed rows in Step12 graph snapshot. Rebuild simple graph, connected components, triangles by ordered triple enumeration, Q by exact group degree sums, ARI by integer pair counts. NetworkX and sklearn are not used.",
+  "snapshot_sha256": "6e129aa1767c947b2708ef046b08118d0b82bea1cf128255ad48a077c04ff69f",
+  "nodes": 19650,
+  "edges": 34406,
+  "triangles": 10528,
+  "closed_edges": 15740,
+  "weight_quantiles_and_threshold_fractions_checked": true,
+  "partitions": 9,
+  "group_sizes_and_edge_counts_exact": true,
+  "modularity_values_checked": 18,
+  "max_modularity_difference": 3.3306690738754696e-14,
+  "ari_values_checked": 30,
+  "max_ari_difference": 0.0
+}

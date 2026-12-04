@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "trial_id": "20_07_C75L2_s43",
+  "fit_seconds": 12.8839643,
+  "trees_and_leaf_counts_match": true,
+  "repeated_predict_calls": 5,
+  "distinct_outcomes": 2,
+  "local_reconstruction": true
+}

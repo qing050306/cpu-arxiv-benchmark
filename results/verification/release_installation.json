@@ -1,0 +1,86 @@
+{
+  "passed": true,
+  "date_utc": "2026-11-04",
+  "method": "Extract the source ZIP into a new directory; ordinary wheel reinstall into the fresh locked Conda environment; run all commands from the extracted root.",
+  "candidate_archive_sha256": "4ae0f9158e8e6b18c54b9a2b95844a675a9b2329cf0dd9ddd67a6e93e76f6f9f",
+  "manifest_payload_files_verified": 90,
+  "installed_in_environment_site_packages": true,
+  "code_sha256": "0bf2ba4bcae8cf424347fb517cdbb978cd287607d6ca2784a776473bb26e1c9b",
+  "source_file_sha256": {
+    "__init__.py": "11d9ed142309fdae54b9d3935702c175c9a2016807835c952d64ddae3a6d4b94",
+    "__main__.py": "6a170fc866c867a1e5812daad308396f0940a23f2ecf55e56be39d5d67d23f10",
+    "cli.py": "fda840fbff583469c036b01792c4648b4df512cdd1b99e3da703d90920924882",
+    "config.py": "c2c08d1907a5ed26ce1fd55808e31784de8839805371b7ddcd2d945697c88d89",
+    "data.py": "2c21c6a3a039f8acda5256c8dbf76cb3165e21cc38eadcd4efef4bd8f8906d51",
+    "download.py": "ed88561e3037f510909a12a587a6ed991441b0891205e63045902cf285b747dd",
+    "io.py": "8c5ae5eeaba75c133eb29a4d3b46825fad364417df84fc23f66b3bfa4520ceb7",
+    "metrics.py": "382c66f260c8662c13952f9c7ca0ada9e3f086b0965ef2dab4d9aa99444bb0a9",
+    "runner.py": "ea3f17b225945a44230c85080de0c59165c4ff3f19fedec48bc4f32de8ff5ee3",
+    "runtime.py": "9ca6ec28b6be7f7d7bd921f2605b1d6e46b0923bc73f9be089b7923b0dfe2144",
+    "summary.py": "52c2794862e77f30b3502f9169a322fce389529613bb8daefbfb9706e45e2944",
+    "verify.py": "20e49e23938d460ab338bbcadb6e077452d1aa95668681b8ad33891114071023",
+    "worker.py": "c2a9e842c2ca64555ca070a233b008c7b37076bc163af5c6066932f821c2d611"
+  },
+  "unit_tests_passed": 14,
+  "synthetic_trials_completed": 9,
+  "synthetic_integrity_checks_passed": 72,
+  "synthetic_resume_skipped": 9,
+  "commands": [
+    {
+      "check": "ordinary_wheel_install",
+      "return_code": 0,
+      "seconds": 1.6915369999999998
+    },
+    {
+      "check": "unit_tests",
+      "return_code": 0,
+      "seconds": 1.2888268
+    },
+    {
+      "check": "doctor_one_thread",
+      "return_code": 0,
+      "seconds": 1.0847886
+    },
+    {
+      "check": "doctor_four_threads",
+      "return_code": 0,
+      "seconds": 1.0968957999999995
+    },
+    {
+      "check": "full_plan",
+      "return_code": 0,
+      "seconds": 0.11273269999999957
+    },
+    {
+      "check": "synthetic_run",
+      "return_code": 0,
+      "seconds": 17.4972013
+    },
+    {
+      "check": "synthetic_verify",
+      "return_code": 0,
+      "seconds": 1.2064255999999993
+    },
+    {
+      "check": "synthetic_resume",
+      "return_code": 0,
+      "seconds": 3.070134200000002
+    },
+    {
+      "check": "scientific_figures",
+      "return_code": 0,
+      "seconds": 1.5037397000000006
+    },
+    {
+      "check": "historical_comparator",
+      "return_code": 0,
+      "seconds": 2.9320418000000004
+    },
+    {
+      "check": "rebuild_release",
+      "return_code": 0,
+      "seconds": 0.2328563999999993
+    }
+  ],
+  "release_note": "Final source ZIP adds this verification record. Executable source/configuration and test files match the tested extracted payload."
+}

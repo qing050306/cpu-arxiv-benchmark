@@ -1,0 +1,29 @@
+{
+  "compared": [
+    {
+      "stage": "validation",
+      "condition": "none",
+      "papers": 7000
+    },
+    {
+      "stage": "validation",
+      "condition": "era_sqrt",
+      "papers": 7000
+    },
+    {
+      "stage": "test",
+      "condition": "none",
+      "papers": 15000
+    },
+    {
+      "stage": "test",
+      "condition": "era_sqrt",
+      "papers": 15000
+    }
+  ],
+  "single_fit_rows_checked": 8,
+  "era_run_rows_checked": 32,
+  "raw_prediction_time_calls_checked": 40,
+  "maximum_overall_metric_difference": 4.440892098500626e-16,
+  "passed": true
+}

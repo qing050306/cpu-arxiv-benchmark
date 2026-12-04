@@ -1,0 +1,7 @@
+baseline,candidate,seed,ari_all,ari_giant
+louvain_base,label_propagation,42,0.2511619892279431,0.2382925479506738
+louvain_base,label_propagation,43,0.23536421769860494,0.223677291417723
+louvain_base,label_propagation,44,0.24374910415061388,0.2287211934384188
+louvain_base,louvain_triangle,42,0.6608436160461214,0.6529547724439438
+louvain_base,louvain_triangle,43,0.6517954623110357,0.6438616811396272
+louvain_base,louvain_triangle,44,0.6264221952624351,0.6175207691385476

@@ -1,0 +1,8349 @@
+{
+  "passed": false,
+  "checks_passed": 1449,
+  "checks_total": 1453,
+  "planned_trials": 102,
+  "compared_historical_reference": true,
+  "timing_policy": "Measured timing is retained; it is not required to equal a historical run.",
+  "checks": [
+    {
+      "check": "configuration fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "plan fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "prepared artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "course split",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_01_J1_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_01_J1_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_01_J1_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_01_J1_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_01_J1_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_01_J1_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_01_J1_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_01_J1_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_01_J1_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_01_J1_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_01_J1_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.4498,
+        "actual": 0.4498
+      }
+    },
+    {
+      "check": "06_01_J1_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.15298420704714788,
+        "actual": 0.15298420704714788
+      }
+    },
+    {
+      "check": "06_01_J1_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3807518372090912,
+        "actual": 0.3807518372090912
+      }
+    },
+    {
+      "check": "06_01_J1_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_02_J2_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_02_J2_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_02_J2_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_02_J2_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_02_J2_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_02_J2_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_02_J2_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_02_J2_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_02_J2_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_02_J2_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_02_J2_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.4498,
+        "actual": 0.4498
+      }
+    },
+    {
+      "check": "06_02_J2_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.15298420704714788,
+        "actual": 0.15298420704714788
+      }
+    },
+    {
+      "check": "06_02_J2_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3807518372090912,
+        "actual": 0.3807518372090912
+      }
+    },
+    {
+      "check": "06_02_J2_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_03_J4_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_03_J4_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_03_J4_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_03_J4_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_03_J4_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_03_J4_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_03_J4_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_03_J4_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_03_J4_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_03_J4_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "06_03_J4_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.4498,
+        "actual": 0.4498
+      }
+    },
+    {
+      "check": "06_03_J4_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.15298420704714788,
+        "actual": 0.15298420704714788
+      }
+    },
+    {
+      "check": "06_03_J4_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3807518372090912,
+        "actual": 0.3807518372090912
+      }
+    },
+    {
+      "check": "06_03_J4_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "07_01_M0_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "07_01_M0_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "07_01_M0_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "07_01_M0_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "07_01_M0_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "07_01_M0_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "07_01_M0_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "07_01_M0_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "07_01_M0_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "07_01_M0_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "07_01_M0_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.547,
+        "actual": 0.547
+      }
+    },
+    {
+      "check": "07_01_M0_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.33392393737502357,
+        "actual": 0.33392393737502357
+      }
+    },
+    {
+      "check": "07_01_M0_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5301993041668103,
+        "actual": 0.5301993041668103
+      }
+    },
+    {
+      "check": "07_01_M0_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 46,
+        "actual": 46
+      }
+    },
+    {
+      "check": "07_01_M0_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "08_01_LR_REF_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "08_01_LR_REF_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "08_01_LR_REF_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "08_01_LR_REF_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "08_01_LR_REF_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "08_01_LR_REF_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "08_01_LR_REF_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "08_01_LR_REF_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "08_01_LR_REF_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "08_01_LR_REF_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "08_01_LR_REF_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5372666666666667,
+        "actual": 0.5372666666666667
+      }
+    },
+    {
+      "check": "08_01_LR_REF_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.33575413611758476,
+        "actual": 0.33575413611758476
+      }
+    },
+    {
+      "check": "08_01_LR_REF_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5214316256837997,
+        "actual": 0.5214316256837997
+      }
+    },
+    {
+      "check": "08_01_LR_REF_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 186,
+        "actual": 186
+      }
+    },
+    {
+      "check": "08_01_LR_REF_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "09_01_J1_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "09_01_J1_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "09_01_J1_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "09_01_J1_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "09_01_J1_s42 recomputed r2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "09_01_J1_s42 recomputed mae",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "09_01_J1_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "09_01_J1_s42 reference r2",
+      "passed": true,
+      "detail": {
+        "reference": 0.13813852496818702,
+        "actual": 0.13813852496818702
+      }
+    },
+    {
+      "check": "09_01_J1_s42 reference mae",
+      "passed": true,
+      "detail": {
+        "reference": 2.381360774460036,
+        "actual": 2.381360774460036
+      }
+    },
+    {
+      "check": "09_02_J2_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "09_02_J2_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "09_02_J2_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "09_02_J2_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "09_02_J2_s42 recomputed r2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "09_02_J2_s42 recomputed mae",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "09_02_J2_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "09_02_J2_s42 reference r2",
+      "passed": true,
+      "detail": {
+        "reference": 0.1381385249681869,
+        "actual": 0.13813852496818702
+      }
+    },
+    {
+      "check": "09_02_J2_s42 reference mae",
+      "passed": true,
+      "detail": {
+        "reference": 2.381360774460036,
+        "actual": 2.381360774460036
+      }
+    },
+    {
+      "check": "09_03_J4_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "09_03_J4_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "09_03_J4_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "09_03_J4_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "09_03_J4_s42 recomputed r2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "09_03_J4_s42 recomputed mae",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "09_03_J4_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "09_03_J4_s42 reference r2",
+      "passed": true,
+      "detail": {
+        "reference": 0.13813852496818724,
+        "actual": 0.13813852496818857
+      }
+    },
+    {
+      "check": "09_03_J4_s42 reference mae",
+      "passed": true,
+      "detail": {
+        "reference": 2.3813607744600356,
+        "actual": 2.3813607744600334
+      }
+    },
+    {
+      "check": "10_01_T1_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "10_01_T1_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "10_01_T1_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "10_01_T1_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "10_01_T1_s42 recomputed r2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "10_01_T1_s42 recomputed mae",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "10_01_T1_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "10_01_T1_s42 reference r2",
+      "passed": true,
+      "detail": {
+        "reference": 0.14413799288317353,
+        "actual": 0.14413799288317353
+      }
+    },
+    {
+      "check": "10_01_T1_s42 reference mae",
+      "passed": true,
+      "detail": {
+        "reference": 2.353254346020259,
+        "actual": 2.353254346020259
+      }
+    },
+    {
+      "check": "10_01_T1_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 222,
+        "actual": 222
+      }
+    },
+    {
+      "check": "10_02_T2_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "10_02_T2_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "10_02_T2_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "10_02_T2_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "10_02_T2_s42 recomputed r2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "10_02_T2_s42 recomputed mae",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "10_02_T2_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "10_02_T2_s42 reference r2",
+      "passed": true,
+      "detail": {
+        "reference": 0.14413799288317353,
+        "actual": 0.14413799288317353
+      }
+    },
+    {
+      "check": "10_02_T2_s42 reference mae",
+      "passed": true,
+      "detail": {
+        "reference": 2.353254346020259,
+        "actual": 2.353254346020259
+      }
+    },
+    {
+      "check": "10_02_T2_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 222,
+        "actual": 222
+      }
+    },
+    {
+      "check": "10_03_T4_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "10_03_T4_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "10_03_T4_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "10_03_T4_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "10_03_T4_s42 recomputed r2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "10_03_T4_s42 recomputed mae",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "10_03_T4_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "10_03_T4_s42 reference r2",
+      "passed": true,
+      "detail": {
+        "reference": 0.14413799288317353,
+        "actual": 0.14413799288317353
+      }
+    },
+    {
+      "check": "10_03_T4_s42 reference mae",
+      "passed": true,
+      "detail": {
+        "reference": 2.353254346020259,
+        "actual": 2.353254346020259
+      }
+    },
+    {
+      "check": "10_03_T4_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 222,
+        "actual": 222
+      }
+    },
+    {
+      "check": "11_01_FULL_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "11_01_FULL_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "11_01_FULL_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "11_01_FULL_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "11_01_FULL_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "11_01_FULL_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "11_01_FULL_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "11_01_FULL_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "11_01_FULL_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "11_01_FULL_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "11_01_FULL_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.47840207859694706,
+        "actual": 0.47840207859694706
+      }
+    },
+    {
+      "check": "11_01_FULL_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.18518885898850215,
+        "actual": 0.18518885898850215
+      }
+    },
+    {
+      "check": "11_01_FULL_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.41829888048497155,
+        "actual": 0.41829888048497155
+      }
+    },
+    {
+      "check": "11_01_FULL_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "12_01_LOUVAIN_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "12_01_LOUVAIN_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "12_01_LOUVAIN_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "12_01_LOUVAIN_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "12_01_LOUVAIN_s42 reference modularity",
+      "passed": true,
+      "detail": {
+        "reference": 0.7949586414567565,
+        "actual": 0.7949586414567565
+      }
+    },
+    {
+      "check": "12_01_LOUVAIN_s42 reference community_count",
+      "passed": true,
+      "detail": {
+        "reference": 1624,
+        "actual": 1624
+      }
+    },
+    {
+      "check": "13_01_B0_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_01_B0_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_01_B0_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_01_B0_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_01_B0_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_01_B0_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_01_B0_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_01_B0_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_01_B0_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_01_B0_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_01_B0_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.44157142857142856,
+        "actual": 0.44157142857142856
+      }
+    },
+    {
+      "check": "13_01_B0_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.15123835136688699,
+        "actual": 0.15123835136688699
+      }
+    },
+    {
+      "check": "13_01_B0_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3756989453370095,
+        "actual": 0.3756989453370095
+      }
+    },
+    {
+      "check": "13_01_B0_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_02_T75_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_02_T75_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_02_T75_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_02_T75_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_02_T75_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_02_T75_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_02_T75_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_02_T75_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_02_T75_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_02_T75_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_02_T75_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.4342857142857143,
+        "actual": 0.4342857142857143
+      }
+    },
+    {
+      "check": "13_02_T75_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.1481627000532594,
+        "actual": 0.1481627000532594
+      }
+    },
+    {
+      "check": "13_02_T75_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3689894131316697,
+        "actual": 0.3689894131316697
+      }
+    },
+    {
+      "check": "13_02_T75_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_03_L2_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_03_L2_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_03_L2_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_03_L2_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_03_L2_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_03_L2_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_03_L2_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_03_L2_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_03_L2_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_03_L2_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_03_L2_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.44942857142857146,
+        "actual": 0.44942857142857146
+      }
+    },
+    {
+      "check": "13_03_L2_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.1630682785114784,
+        "actual": 0.1630682785114784
+      }
+    },
+    {
+      "check": "13_03_L2_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3870688234080264,
+        "actual": 0.3870688234080264
+      }
+    },
+    {
+      "check": "13_03_L2_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_04_L1_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_04_L1_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_04_L1_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_04_L1_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_04_L1_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_04_L1_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_04_L1_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_04_L1_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_04_L1_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_04_L1_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_04_L1_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.4492857142857143,
+        "actual": 0.4492857142857143
+      }
+    },
+    {
+      "check": "13_04_L1_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.16222864066112574,
+        "actual": 0.16222864066112574
+      }
+    },
+    {
+      "check": "13_04_L1_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3879378779459196,
+        "actual": 0.3879378779459196
+      }
+    },
+    {
+      "check": "13_04_L1_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_05_D20_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_05_D20_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_05_D20_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_05_D20_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_05_D20_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_05_D20_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_05_D20_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_05_D20_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_05_D20_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_05_D20_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13_05_D20_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.43985714285714284,
+        "actual": 0.43985714285714284
+      }
+    },
+    {
+      "check": "13_05_D20_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.15164128002882607,
+        "actual": 0.15164128002882607
+      }
+    },
+    {
+      "check": "13_05_D20_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.37406679561941475,
+        "actual": 0.37406679561941475
+      }
+    },
+    {
+      "check": "13_05_D20_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_01_B0_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_01_B0_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_01_B0_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_01_B0_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_01_B0_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_01_B0_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_01_B0_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_01_B0_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_01_B0_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_01_B0_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_01_B0_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.44157142857142856,
+        "actual": 0.44157142857142856
+      }
+    },
+    {
+      "check": "14_01_B0_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.15123835136688699,
+        "actual": 0.15123835136688699
+      }
+    },
+    {
+      "check": "14_01_B0_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3756989453370095,
+        "actual": 0.3756989453370095
+      }
+    },
+    {
+      "check": "14_01_B0_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_02_T75_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_02_T75_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_02_T75_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_02_T75_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_02_T75_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_02_T75_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_02_T75_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_02_T75_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_02_T75_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_02_T75_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_02_T75_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.4342857142857143,
+        "actual": 0.4342857142857143
+      }
+    },
+    {
+      "check": "14_02_T75_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.1481627000532594,
+        "actual": 0.1481627000532594
+      }
+    },
+    {
+      "check": "14_02_T75_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3689894131316697,
+        "actual": 0.3689894131316697
+      }
+    },
+    {
+      "check": "14_02_T75_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_03_L2_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_03_L2_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_03_L2_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_03_L2_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_03_L2_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_03_L2_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_03_L2_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_03_L2_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_03_L2_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_03_L2_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_03_L2_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.44942857142857146,
+        "actual": 0.44942857142857146
+      }
+    },
+    {
+      "check": "14_03_L2_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.1630682785114784,
+        "actual": 0.1630682785114784
+      }
+    },
+    {
+      "check": "14_03_L2_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3870688234080264,
+        "actual": 0.3870688234080264
+      }
+    },
+    {
+      "check": "14_03_L2_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_04_D20_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_04_D20_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_04_D20_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_04_D20_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_04_D20_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_04_D20_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_04_D20_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_04_D20_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_04_D20_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_04_D20_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_04_D20_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.43985714285714284,
+        "actual": 0.43985714285714284
+      }
+    },
+    {
+      "check": "14_04_D20_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.15164128002882607,
+        "actual": 0.15164128002882607
+      }
+    },
+    {
+      "check": "14_04_D20_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.37406679561941475,
+        "actual": 0.37406679561941475
+      }
+    },
+    {
+      "check": "14_04_D20_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_05_C75L2_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_05_C75L2_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_05_C75L2_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_05_C75L2_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_05_C75L2_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_05_C75L2_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_05_C75L2_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_05_C75L2_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_05_C75L2_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_05_C75L2_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_05_C75L2_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.43942857142857145,
+        "actual": 0.43942857142857145
+      }
+    },
+    {
+      "check": "14_05_C75L2_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.15765695213503922,
+        "actual": 0.15765695213503922
+      }
+    },
+    {
+      "check": "14_05_C75L2_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.378570608143074,
+        "actual": 0.378570608143074
+      }
+    },
+    {
+      "check": "14_05_C75L2_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_06_C100L2_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_06_C100L2_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_06_C100L2_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_06_C100L2_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_06_C100L2_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_06_C100L2_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_06_C100L2_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_06_C100L2_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_06_C100L2_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_06_C100L2_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_06_C100L2_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.44471428571428573,
+        "actual": 0.44471428571428573
+      }
+    },
+    {
+      "check": "14_06_C100L2_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.16043703066309178,
+        "actual": 0.16043703066309178
+      }
+    },
+    {
+      "check": "14_06_C100L2_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3832694286864974,
+        "actual": 0.3832694286864974
+      }
+    },
+    {
+      "check": "14_06_C100L2_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_07_L2_s43 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_07_L2_s43 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_07_L2_s43 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_07_L2_s43 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_07_L2_s43 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_07_L2_s43 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_07_L2_s43 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_07_L2_s43 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_07_L2_s43 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_07_L2_s43 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_07_L2_s43 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.45071428571428573,
+        "actual": 0.45071428571428573
+      }
+    },
+    {
+      "check": "14_07_L2_s43 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.16368891236389088,
+        "actual": 0.16368891236389088
+      }
+    },
+    {
+      "check": "14_07_L2_s43 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.38890775833909114,
+        "actual": 0.38890775833909114
+      }
+    },
+    {
+      "check": "14_07_L2_s43 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_08_D20_s43 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_08_D20_s43 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_08_D20_s43 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_08_D20_s43 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_08_D20_s43 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_08_D20_s43 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_08_D20_s43 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_08_D20_s43 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_08_D20_s43 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_08_D20_s43 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_08_D20_s43 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.44471428571428573,
+        "actual": 0.44471428571428573
+      }
+    },
+    {
+      "check": "14_08_D20_s43 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.15194419931379852,
+        "actual": 0.15194419931379852
+      }
+    },
+    {
+      "check": "14_08_D20_s43 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.37702186354934697,
+        "actual": 0.37702186354934697
+      }
+    },
+    {
+      "check": "14_08_D20_s43 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_09_C75L2_s43 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_09_C75L2_s43 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_09_C75L2_s43 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_09_C75L2_s43 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_09_C75L2_s43 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_09_C75L2_s43 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_09_C75L2_s43 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_09_C75L2_s43 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_09_C75L2_s43 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_09_C75L2_s43 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_09_C75L2_s43 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.44285714285714284,
+        "actual": 0.44285714285714284
+      }
+    },
+    {
+      "check": "14_09_C75L2_s43 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.160663520701292,
+        "actual": 0.160663520701292
+      }
+    },
+    {
+      "check": "14_09_C75L2_s43 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.38282805960753935,
+        "actual": 0.38282805960753935
+      }
+    },
+    {
+      "check": "14_09_C75L2_s43 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_10_C100L2_s43 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_10_C100L2_s43 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_10_C100L2_s43 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_10_C100L2_s43 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_10_C100L2_s43 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_10_C100L2_s43 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_10_C100L2_s43 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_10_C100L2_s43 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_10_C100L2_s43 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_10_C100L2_s43 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_10_C100L2_s43 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.4482857142857143,
+        "actual": 0.4482857142857143
+      }
+    },
+    {
+      "check": "14_10_C100L2_s43 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.164572614967184,
+        "actual": 0.164572614967184
+      }
+    },
+    {
+      "check": "14_10_C100L2_s43 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3876198984387342,
+        "actual": 0.3876198984387342
+      }
+    },
+    {
+      "check": "14_10_C100L2_s43 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_11_B0_s43 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_11_B0_s43 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_11_B0_s43 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_11_B0_s43 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_11_B0_s43 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_11_B0_s43 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_11_B0_s43 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_11_B0_s43 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_11_B0_s43 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_11_B0_s43 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_11_B0_s43 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.4431428571428571,
+        "actual": 0.4431428571428571
+      }
+    },
+    {
+      "check": "14_11_B0_s43 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.1515750919957953,
+        "actual": 0.1515750919957953
+      }
+    },
+    {
+      "check": "14_11_B0_s43 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.37578389802103,
+        "actual": 0.37578389802103
+      }
+    },
+    {
+      "check": "14_11_B0_s43 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_12_T75_s43 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_12_T75_s43 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_12_T75_s43 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_12_T75_s43 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_12_T75_s43 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_12_T75_s43 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_12_T75_s43 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_12_T75_s43 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_12_T75_s43 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_12_T75_s43 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_12_T75_s43 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.435,
+        "actual": 0.435
+      }
+    },
+    {
+      "check": "14_12_T75_s43 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.14832375412842813,
+        "actual": 0.14832375412842813
+      }
+    },
+    {
+      "check": "14_12_T75_s43 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.36859800304733953,
+        "actual": 0.36859800304733953
+      }
+    },
+    {
+      "check": "14_12_T75_s43 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_13_C75L2_s44 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_13_C75L2_s44 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_13_C75L2_s44 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_13_C75L2_s44 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_13_C75L2_s44 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_13_C75L2_s44 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_13_C75L2_s44 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_13_C75L2_s44 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_13_C75L2_s44 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_13_C75L2_s44 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_13_C75L2_s44 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.44471428571428573,
+        "actual": 0.44471428571428573
+      }
+    },
+    {
+      "check": "14_13_C75L2_s44 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.16383022368538724,
+        "actual": 0.16383022368538724
+      }
+    },
+    {
+      "check": "14_13_C75L2_s44 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.38439955591512764,
+        "actual": 0.38439955591512764
+      }
+    },
+    {
+      "check": "14_13_C75L2_s44 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_14_C100L2_s44 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_14_C100L2_s44 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_14_C100L2_s44 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_14_C100L2_s44 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_14_C100L2_s44 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_14_C100L2_s44 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_14_C100L2_s44 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_14_C100L2_s44 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_14_C100L2_s44 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_14_C100L2_s44 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_14_C100L2_s44 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.44885714285714284,
+        "actual": 0.44885714285714284
+      }
+    },
+    {
+      "check": "14_14_C100L2_s44 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.16396490219442308,
+        "actual": 0.16396490219442308
+      }
+    },
+    {
+      "check": "14_14_C100L2_s44 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.38683826410468725,
+        "actual": 0.38683826410468725
+      }
+    },
+    {
+      "check": "14_14_C100L2_s44 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_15_B0_s44 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_15_B0_s44 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_15_B0_s44 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_15_B0_s44 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_15_B0_s44 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_15_B0_s44 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_15_B0_s44 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_15_B0_s44 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_15_B0_s44 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_15_B0_s44 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_15_B0_s44 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.4412857142857143,
+        "actual": 0.4412857142857143
+      }
+    },
+    {
+      "check": "14_15_B0_s44 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.15227175192336162,
+        "actual": 0.15227175192336162
+      }
+    },
+    {
+      "check": "14_15_B0_s44 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3751984608701553,
+        "actual": 0.3751984608701553
+      }
+    },
+    {
+      "check": "14_15_B0_s44 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_16_T75_s44 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_16_T75_s44 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_16_T75_s44 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_16_T75_s44 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_16_T75_s44 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_16_T75_s44 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_16_T75_s44 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_16_T75_s44 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_16_T75_s44 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_16_T75_s44 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_16_T75_s44 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.44042857142857145,
+        "actual": 0.44042857142857145
+      }
+    },
+    {
+      "check": "14_16_T75_s44 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.15254829054312494,
+        "actual": 0.15254829054312494
+      }
+    },
+    {
+      "check": "14_16_T75_s44 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.37473121934471043,
+        "actual": 0.37473121934471043
+      }
+    },
+    {
+      "check": "14_16_T75_s44 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_17_L2_s44 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_17_L2_s44 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_17_L2_s44 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_17_L2_s44 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_17_L2_s44 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_17_L2_s44 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_17_L2_s44 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_17_L2_s44 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_17_L2_s44 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_17_L2_s44 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_17_L2_s44 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.45071428571428573,
+        "actual": 0.45071428571428573
+      }
+    },
+    {
+      "check": "14_17_L2_s44 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.16542921767189986,
+        "actual": 0.16542921767189986
+      }
+    },
+    {
+      "check": "14_17_L2_s44 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.38959906298876595,
+        "actual": 0.38959906298876595
+      }
+    },
+    {
+      "check": "14_17_L2_s44 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_18_D20_s44 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_18_D20_s44 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_18_D20_s44 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_18_D20_s44 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_18_D20_s44 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_18_D20_s44 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_18_D20_s44 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_18_D20_s44 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_18_D20_s44 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_18_D20_s44 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14_18_D20_s44 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.4397142857142857,
+        "actual": 0.4397142857142857
+      }
+    },
+    {
+      "check": "14_18_D20_s44 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.15157596071654578,
+        "actual": 0.15157596071654578
+      }
+    },
+    {
+      "check": "14_18_D20_s44 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3748177598301462,
+        "actual": 0.3748177598301462
+      }
+    },
+    {
+      "check": "14_18_D20_s44 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_01_M0_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_01_M0_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_01_M0_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_01_M0_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_01_M0_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_01_M0_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_01_M0_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_01_M0_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_01_M0_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_01_M0_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_01_M0_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5437142857142857,
+        "actual": 0.5437142857142857
+      }
+    },
+    {
+      "check": "15_01_M0_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.34373917112025676,
+        "actual": 0.34373917112025676
+      }
+    },
+    {
+      "check": "15_01_M0_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.53238464616187,
+        "actual": 0.53238464616187
+      }
+    },
+    {
+      "check": "15_01_M0_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 80,
+        "actual": 80
+      }
+    },
+    {
+      "check": "15_01_M0_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_02_LR10_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_02_LR10_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_02_LR10_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_02_LR10_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_02_LR10_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_02_LR10_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_02_LR10_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_02_LR10_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_02_LR10_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_02_LR10_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_02_LR10_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5377142857142857,
+        "actual": 0.5377142857142857
+      }
+    },
+    {
+      "check": "15_02_LR10_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.33592450948759056,
+        "actual": 0.33592450948759056
+      }
+    },
+    {
+      "check": "15_02_LR10_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5263563553137254,
+        "actual": 0.5263563553137254
+      }
+    },
+    {
+      "check": "15_02_LR10_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 40,
+        "actual": 40
+      }
+    },
+    {
+      "check": "15_02_LR10_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_03_BS512_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_03_BS512_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_03_BS512_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_03_BS512_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_03_BS512_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_03_BS512_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_03_BS512_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_03_BS512_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_03_BS512_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_03_BS512_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_03_BS512_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.547,
+        "actual": 0.547
+      }
+    },
+    {
+      "check": "15_03_BS512_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3356391032070633,
+        "actual": 0.3356391032070633
+      }
+    },
+    {
+      "check": "15_03_BS512_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5341289169504109,
+        "actual": 0.5341289169504109
+      }
+    },
+    {
+      "check": "15_03_BS512_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 85,
+        "actual": 85
+      }
+    },
+    {
+      "check": "15_03_BS512_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_04_A100_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_04_A100_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_04_A100_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_04_A100_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_04_A100_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_04_A100_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_04_A100_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_04_A100_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_04_A100_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_04_A100_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_04_A100_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5488571428571428,
+        "actual": 0.5488571428571428
+      }
+    },
+    {
+      "check": "15_04_A100_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3495280885489226,
+        "actual": 0.3495280885489226
+      }
+    },
+    {
+      "check": "15_04_A100_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5368343705317926,
+        "actual": 0.5368343705317926
+      }
+    },
+    {
+      "check": "15_04_A100_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 76,
+        "actual": 76
+      }
+    },
+    {
+      "check": "15_04_A100_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_05_P10_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_05_P10_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_05_P10_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_05_P10_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_05_P10_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_05_P10_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_05_P10_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_05_P10_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_05_P10_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_05_P10_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "15_05_P10_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5447142857142857,
+        "actual": 0.5447142857142857
+      }
+    },
+    {
+      "check": "15_05_P10_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3338838279431001,
+        "actual": 0.3338838279431001
+      }
+    },
+    {
+      "check": "15_05_P10_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5309161628334762,
+        "actual": 0.5309161628334762
+      }
+    },
+    {
+      "check": "15_05_P10_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 39,
+        "actual": 39
+      }
+    },
+    {
+      "check": "15_05_P10_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_01_M0_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_01_M0_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_01_M0_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_01_M0_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_01_M0_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_01_M0_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_01_M0_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_01_M0_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_01_M0_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_01_M0_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_01_M0_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5437142857142857,
+        "actual": 0.5437142857142857
+      }
+    },
+    {
+      "check": "16_01_M0_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.34373917112025676,
+        "actual": 0.34373917112025676
+      }
+    },
+    {
+      "check": "16_01_M0_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.53238464616187,
+        "actual": 0.53238464616187
+      }
+    },
+    {
+      "check": "16_01_M0_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 80,
+        "actual": 80
+      }
+    },
+    {
+      "check": "16_01_M0_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_02_A100_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_02_A100_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_02_A100_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_02_A100_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_02_A100_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_02_A100_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_02_A100_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_02_A100_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_02_A100_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_02_A100_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_02_A100_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5488571428571428,
+        "actual": 0.5488571428571428
+      }
+    },
+    {
+      "check": "16_02_A100_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3495280885489226,
+        "actual": 0.3495280885489226
+      }
+    },
+    {
+      "check": "16_02_A100_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5368343705317926,
+        "actual": 0.5368343705317926
+      }
+    },
+    {
+      "check": "16_02_A100_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 76,
+        "actual": 76
+      }
+    },
+    {
+      "check": "16_02_A100_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_03_P10_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_03_P10_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_03_P10_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_03_P10_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_03_P10_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_03_P10_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_03_P10_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_03_P10_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_03_P10_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_03_P10_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_03_P10_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5447142857142857,
+        "actual": 0.5447142857142857
+      }
+    },
+    {
+      "check": "16_03_P10_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3338838279431001,
+        "actual": 0.3338838279431001
+      }
+    },
+    {
+      "check": "16_03_P10_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5309161628334762,
+        "actual": 0.5309161628334762
+      }
+    },
+    {
+      "check": "16_03_P10_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 39,
+        "actual": 39
+      }
+    },
+    {
+      "check": "16_03_P10_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_04_A100P10_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_04_A100P10_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_04_A100P10_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_04_A100P10_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_04_A100P10_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_04_A100P10_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_04_A100P10_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_04_A100P10_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_04_A100P10_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_04_A100P10_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_04_A100P10_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5495714285714286,
+        "actual": 0.5495714285714286
+      }
+    },
+    {
+      "check": "16_04_A100P10_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3337233733872826,
+        "actual": 0.3337233733872826
+      }
+    },
+    {
+      "check": "16_04_A100P10_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5343260828225203,
+        "actual": 0.5343260828225203
+      }
+    },
+    {
+      "check": "16_04_A100P10_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 39,
+        "actual": 39
+      }
+    },
+    {
+      "check": "16_04_A100P10_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_05_A100_s43 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_05_A100_s43 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_05_A100_s43 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_05_A100_s43 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_05_A100_s43 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_05_A100_s43 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_05_A100_s43 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_05_A100_s43 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_05_A100_s43 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_05_A100_s43 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_05_A100_s43 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.551,
+        "actual": 0.551
+      }
+    },
+    {
+      "check": "16_05_A100_s43 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3451255806421047,
+        "actual": 0.3451255806421047
+      }
+    },
+    {
+      "check": "16_05_A100_s43 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5363837993884227,
+        "actual": 0.5363837993884227
+      }
+    },
+    {
+      "check": "16_05_A100_s43 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 54,
+        "actual": 54
+      }
+    },
+    {
+      "check": "16_05_A100_s43 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_06_P10_s43 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_06_P10_s43 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_06_P10_s43 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_06_P10_s43 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_06_P10_s43 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_06_P10_s43 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_06_P10_s43 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_06_P10_s43 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_06_P10_s43 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_06_P10_s43 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_06_P10_s43 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5475714285714286,
+        "actual": 0.5475714285714286
+      }
+    },
+    {
+      "check": "16_06_P10_s43 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3437867470556141,
+        "actual": 0.3437867470556141
+      }
+    },
+    {
+      "check": "16_06_P10_s43 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5337165710982504,
+        "actual": 0.5337165710982504
+      }
+    },
+    {
+      "check": "16_06_P10_s43 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 44,
+        "actual": 44
+      }
+    },
+    {
+      "check": "16_06_P10_s43 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_07_A100P10_s43 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_07_A100P10_s43 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_07_A100P10_s43 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_07_A100P10_s43 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_07_A100P10_s43 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_07_A100P10_s43 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_07_A100P10_s43 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_07_A100P10_s43 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_07_A100P10_s43 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_07_A100P10_s43 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_07_A100P10_s43 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.551,
+        "actual": 0.551
+      }
+    },
+    {
+      "check": "16_07_A100P10_s43 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3451255806421047,
+        "actual": 0.3451255806421047
+      }
+    },
+    {
+      "check": "16_07_A100P10_s43 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5363837993884227,
+        "actual": 0.5363837993884227
+      }
+    },
+    {
+      "check": "16_07_A100P10_s43 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 44,
+        "actual": 44
+      }
+    },
+    {
+      "check": "16_07_A100P10_s43 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_08_M0_s43 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_08_M0_s43 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_08_M0_s43 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_08_M0_s43 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_08_M0_s43 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_08_M0_s43 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_08_M0_s43 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_08_M0_s43 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_08_M0_s43 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_08_M0_s43 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_08_M0_s43 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5475714285714286,
+        "actual": 0.5475714285714286
+      }
+    },
+    {
+      "check": "16_08_M0_s43 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3437867470556141,
+        "actual": 0.3437867470556141
+      }
+    },
+    {
+      "check": "16_08_M0_s43 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5337165710982504,
+        "actual": 0.5337165710982504
+      }
+    },
+    {
+      "check": "16_08_M0_s43 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 54,
+        "actual": 54
+      }
+    },
+    {
+      "check": "16_08_M0_s43 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_09_P10_s44 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_09_P10_s44 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_09_P10_s44 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_09_P10_s44 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_09_P10_s44 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_09_P10_s44 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_09_P10_s44 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_09_P10_s44 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_09_P10_s44 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_09_P10_s44 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_09_P10_s44 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5418571428571428,
+        "actual": 0.5418571428571428
+      }
+    },
+    {
+      "check": "16_09_P10_s44 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.32997854885670685,
+        "actual": 0.32997854885670685
+      }
+    },
+    {
+      "check": "16_09_P10_s44 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5262049431447698,
+        "actual": 0.5262049431447698
+      }
+    },
+    {
+      "check": "16_09_P10_s44 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 35,
+        "actual": 35
+      }
+    },
+    {
+      "check": "16_09_P10_s44 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_10_A100P10_s44 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_10_A100P10_s44 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_10_A100P10_s44 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_10_A100P10_s44 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_10_A100P10_s44 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_10_A100P10_s44 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_10_A100P10_s44 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_10_A100P10_s44 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_10_A100P10_s44 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_10_A100P10_s44 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_10_A100P10_s44 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5422857142857143,
+        "actual": 0.5422857142857143
+      }
+    },
+    {
+      "check": "16_10_A100P10_s44 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3276446837704772,
+        "actual": 0.3276446837704772
+      }
+    },
+    {
+      "check": "16_10_A100P10_s44 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5262464609928519,
+        "actual": 0.5262464609928519
+      }
+    },
+    {
+      "check": "16_10_A100P10_s44 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 35,
+        "actual": 35
+      }
+    },
+    {
+      "check": "16_10_A100P10_s44 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_11_M0_s44 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_11_M0_s44 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_11_M0_s44 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_11_M0_s44 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_11_M0_s44 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_11_M0_s44 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_11_M0_s44 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_11_M0_s44 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_11_M0_s44 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_11_M0_s44 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_11_M0_s44 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5418571428571428,
+        "actual": 0.5418571428571428
+      }
+    },
+    {
+      "check": "16_11_M0_s44 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.32997854885670685,
+        "actual": 0.32997854885670685
+      }
+    },
+    {
+      "check": "16_11_M0_s44 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5262049431447698,
+        "actual": 0.5262049431447698
+      }
+    },
+    {
+      "check": "16_11_M0_s44 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 45,
+        "actual": 45
+      }
+    },
+    {
+      "check": "16_11_M0_s44 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_12_A100_s44 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_12_A100_s44 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_12_A100_s44 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_12_A100_s44 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_12_A100_s44 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_12_A100_s44 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_12_A100_s44 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_12_A100_s44 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_12_A100_s44 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_12_A100_s44 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "16_12_A100_s44 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5422857142857143,
+        "actual": 0.5422857142857143
+      }
+    },
+    {
+      "check": "16_12_A100_s44 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3276446837704772,
+        "actual": 0.3276446837704772
+      }
+    },
+    {
+      "check": "16_12_A100_s44 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5262464609928519,
+        "actual": 0.5262464609928519
+      }
+    },
+    {
+      "check": "16_12_A100_s44 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 45,
+        "actual": 45
+      }
+    },
+    {
+      "check": "16_12_A100_s44 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_01_LR_REF_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_01_LR_REF_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_01_LR_REF_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_01_LR_REF_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_01_LR_REF_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_01_LR_REF_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_01_LR_REF_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_01_LR_REF_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_01_LR_REF_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_01_LR_REF_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_01_LR_REF_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5362857142857143,
+        "actual": 0.5362857142857143
+      }
+    },
+    {
+      "check": "17_01_LR_REF_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.33241713339957235,
+        "actual": 0.33241713339957235
+      }
+    },
+    {
+      "check": "17_01_LR_REF_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5218037350233273,
+        "actual": 0.5218037350233273
+      }
+    },
+    {
+      "check": "17_01_LR_REF_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 171,
+        "actual": 171
+      }
+    },
+    {
+      "check": "17_01_LR_REF_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_02_SVC_C0p01_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_02_SVC_C0p01_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_02_SVC_C0p01_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_02_SVC_C0p01_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_02_SVC_C0p01_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_02_SVC_C0p01_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_02_SVC_C0p01_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_02_SVC_C0p01_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_02_SVC_C0p01_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_02_SVC_C0p01_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_02_SVC_C0p01_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.517,
+        "actual": 0.517
+      }
+    },
+    {
+      "check": "17_02_SVC_C0p01_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.2507575574514794,
+        "actual": 0.2507575574514794
+      }
+    },
+    {
+      "check": "17_02_SVC_C0p01_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.4762157991938283,
+        "actual": 0.4762157991938283
+      }
+    },
+    {
+      "check": "17_02_SVC_C0p01_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 8,
+        "actual": 8
+      }
+    },
+    {
+      "check": "17_02_SVC_C0p01_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_03_SVC_C0p1_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_03_SVC_C0p1_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_03_SVC_C0p1_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_03_SVC_C0p1_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_03_SVC_C0p1_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_03_SVC_C0p1_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_03_SVC_C0p1_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_03_SVC_C0p1_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_03_SVC_C0p1_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_03_SVC_C0p1_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_03_SVC_C0p1_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5217142857142857,
+        "actual": 0.5217142857142857
+      }
+    },
+    {
+      "check": "17_03_SVC_C0p1_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.27326153272050796,
+        "actual": 0.27326153272050796
+      }
+    },
+    {
+      "check": "17_03_SVC_C0p1_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.48495181419634315,
+        "actual": 0.48495181419634315
+      }
+    },
+    {
+      "check": "17_03_SVC_C0p1_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 11,
+        "actual": 11
+      }
+    },
+    {
+      "check": "17_03_SVC_C0p1_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_04_SVC_C1_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_04_SVC_C1_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_04_SVC_C1_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_04_SVC_C1_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_04_SVC_C1_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_04_SVC_C1_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_04_SVC_C1_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_04_SVC_C1_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_04_SVC_C1_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_04_SVC_C1_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17_04_SVC_C1_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5212857142857142,
+        "actual": 0.5212857142857142
+      }
+    },
+    {
+      "check": "17_04_SVC_C1_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.2746587319725917,
+        "actual": 0.2746587319725917
+      }
+    },
+    {
+      "check": "17_04_SVC_C1_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.48541531801370075,
+        "actual": 0.48541531801370075
+      }
+    },
+    {
+      "check": "17_04_SVC_C1_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 43,
+        "actual": 43
+      }
+    },
+    {
+      "check": "17_04_SVC_C1_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_01_W0_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_01_W0_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_01_W0_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_01_W0_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_01_W0_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_01_W0_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_01_W0_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_01_W0_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_01_W0_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_01_W0_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_01_W0_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5212857142857142,
+        "actual": 0.5212857142857142
+      }
+    },
+    {
+      "check": "18_01_W0_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.2746587319725917,
+        "actual": 0.2746587319725917
+      }
+    },
+    {
+      "check": "18_01_W0_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.48541531801370075,
+        "actual": 0.48541531801370075
+      }
+    },
+    {
+      "check": "18_01_W0_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 43,
+        "actual": 43
+      }
+    },
+    {
+      "check": "18_01_W0_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_02_W_SQRT_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_02_W_SQRT_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_02_W_SQRT_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_02_W_SQRT_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_02_W_SQRT_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_02_W_SQRT_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_02_W_SQRT_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_02_W_SQRT_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_02_W_SQRT_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_02_W_SQRT_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_02_W_SQRT_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5275714285714286,
+        "actual": 0.5275714285714286
+      }
+    },
+    {
+      "check": "18_02_W_SQRT_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.33455504137096836,
+        "actual": 0.33455504137096836
+      }
+    },
+    {
+      "check": "18_02_W_SQRT_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5185725965640708,
+        "actual": 0.5185725965640708
+      }
+    },
+    {
+      "check": "18_02_W_SQRT_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 27,
+        "actual": 27
+      }
+    },
+    {
+      "check": "18_02_W_SQRT_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_03_W_BAL_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_03_W_BAL_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_03_W_BAL_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_03_W_BAL_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_03_W_BAL_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_03_W_BAL_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_03_W_BAL_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_03_W_BAL_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_03_W_BAL_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_03_W_BAL_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "18_03_W_BAL_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.45385714285714285,
+        "actual": 0.45385714285714285
+      }
+    },
+    {
+      "check": "18_03_W_BAL_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3084463148960398,
+        "actual": 0.3084463148960398
+      }
+    },
+    {
+      "check": "18_03_W_BAL_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.4737469004457654,
+        "actual": 0.4737469004457654
+      }
+    },
+    {
+      "check": "18_03_W_BAL_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 34,
+        "actual": 34
+      }
+    },
+    {
+      "check": "18_03_W_BAL_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_01_LR_REF_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_01_LR_REF_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_01_LR_REF_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_01_LR_REF_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_01_LR_REF_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_01_LR_REF_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_01_LR_REF_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_01_LR_REF_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_01_LR_REF_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_01_LR_REF_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_01_LR_REF_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5362857142857143,
+        "actual": 0.5362857142857143
+      }
+    },
+    {
+      "check": "19_01_LR_REF_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.33241713339957235,
+        "actual": 0.33241713339957235
+      }
+    },
+    {
+      "check": "19_01_LR_REF_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5218037350233273,
+        "actual": 0.5218037350233273
+      }
+    },
+    {
+      "check": "19_01_LR_REF_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 171,
+        "actual": 171
+      }
+    },
+    {
+      "check": "19_01_LR_REF_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_02_SVC_W0_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_02_SVC_W0_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_02_SVC_W0_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_02_SVC_W0_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_02_SVC_W0_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_02_SVC_W0_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_02_SVC_W0_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_02_SVC_W0_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_02_SVC_W0_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_02_SVC_W0_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_02_SVC_W0_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5212857142857142,
+        "actual": 0.5212857142857142
+      }
+    },
+    {
+      "check": "19_02_SVC_W0_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.2746587319725917,
+        "actual": 0.2746587319725917
+      }
+    },
+    {
+      "check": "19_02_SVC_W0_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.48541531801370075,
+        "actual": 0.48541531801370075
+      }
+    },
+    {
+      "check": "19_02_SVC_W0_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 43,
+        "actual": 43
+      }
+    },
+    {
+      "check": "19_02_SVC_W0_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_03_SVC_SQRT_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_03_SVC_SQRT_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_03_SVC_SQRT_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_03_SVC_SQRT_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_03_SVC_SQRT_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_03_SVC_SQRT_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_03_SVC_SQRT_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_03_SVC_SQRT_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_03_SVC_SQRT_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_03_SVC_SQRT_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_03_SVC_SQRT_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5275714285714286,
+        "actual": 0.5275714285714286
+      }
+    },
+    {
+      "check": "19_03_SVC_SQRT_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.33455504137096836,
+        "actual": 0.33455504137096836
+      }
+    },
+    {
+      "check": "19_03_SVC_SQRT_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5185725965640708,
+        "actual": 0.5185725965640708
+      }
+    },
+    {
+      "check": "19_03_SVC_SQRT_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 27,
+        "actual": 27
+      }
+    },
+    {
+      "check": "19_03_SVC_SQRT_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_04_SVC_W0_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_04_SVC_W0_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_04_SVC_W0_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_04_SVC_W0_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_04_SVC_W0_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_04_SVC_W0_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_04_SVC_W0_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_04_SVC_W0_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_04_SVC_W0_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_04_SVC_W0_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_04_SVC_W0_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5212857142857142,
+        "actual": 0.5212857142857142
+      }
+    },
+    {
+      "check": "19_04_SVC_W0_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.2746587319725917,
+        "actual": 0.2746587319725917
+      }
+    },
+    {
+      "check": "19_04_SVC_W0_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.48541531801370075,
+        "actual": 0.48541531801370075
+      }
+    },
+    {
+      "check": "19_04_SVC_W0_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 43,
+        "actual": 43
+      }
+    },
+    {
+      "check": "19_04_SVC_W0_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_05_SVC_SQRT_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_05_SVC_SQRT_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_05_SVC_SQRT_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_05_SVC_SQRT_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_05_SVC_SQRT_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_05_SVC_SQRT_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_05_SVC_SQRT_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_05_SVC_SQRT_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_05_SVC_SQRT_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_05_SVC_SQRT_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_05_SVC_SQRT_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5275714285714286,
+        "actual": 0.5275714285714286
+      }
+    },
+    {
+      "check": "19_05_SVC_SQRT_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.33455504137096836,
+        "actual": 0.33455504137096836
+      }
+    },
+    {
+      "check": "19_05_SVC_SQRT_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5185725965640708,
+        "actual": 0.5185725965640708
+      }
+    },
+    {
+      "check": "19_05_SVC_SQRT_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 27,
+        "actual": 27
+      }
+    },
+    {
+      "check": "19_05_SVC_SQRT_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_06_LR_REF_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_06_LR_REF_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_06_LR_REF_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_06_LR_REF_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_06_LR_REF_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_06_LR_REF_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_06_LR_REF_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_06_LR_REF_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_06_LR_REF_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_06_LR_REF_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_06_LR_REF_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5362857142857143,
+        "actual": 0.5362857142857143
+      }
+    },
+    {
+      "check": "19_06_LR_REF_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.33241713339957235,
+        "actual": 0.33241713339957235
+      }
+    },
+    {
+      "check": "19_06_LR_REF_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5218037350233273,
+        "actual": 0.5218037350233273
+      }
+    },
+    {
+      "check": "19_06_LR_REF_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 171,
+        "actual": 171
+      }
+    },
+    {
+      "check": "19_06_LR_REF_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_07_SVC_SQRT_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_07_SVC_SQRT_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_07_SVC_SQRT_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_07_SVC_SQRT_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_07_SVC_SQRT_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_07_SVC_SQRT_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_07_SVC_SQRT_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_07_SVC_SQRT_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_07_SVC_SQRT_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_07_SVC_SQRT_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_07_SVC_SQRT_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5275714285714286,
+        "actual": 0.5275714285714286
+      }
+    },
+    {
+      "check": "19_07_SVC_SQRT_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.33455504137096836,
+        "actual": 0.33455504137096836
+      }
+    },
+    {
+      "check": "19_07_SVC_SQRT_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5185725965640708,
+        "actual": 0.5185725965640708
+      }
+    },
+    {
+      "check": "19_07_SVC_SQRT_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 27,
+        "actual": 27
+      }
+    },
+    {
+      "check": "19_07_SVC_SQRT_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_08_LR_REF_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_08_LR_REF_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_08_LR_REF_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_08_LR_REF_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_08_LR_REF_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_08_LR_REF_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_08_LR_REF_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_08_LR_REF_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_08_LR_REF_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_08_LR_REF_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_08_LR_REF_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5362857142857143,
+        "actual": 0.5362857142857143
+      }
+    },
+    {
+      "check": "19_08_LR_REF_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.33241713339957235,
+        "actual": 0.33241713339957235
+      }
+    },
+    {
+      "check": "19_08_LR_REF_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5218037350233273,
+        "actual": 0.5218037350233273
+      }
+    },
+    {
+      "check": "19_08_LR_REF_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 171,
+        "actual": 171
+      }
+    },
+    {
+      "check": "19_08_LR_REF_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_09_SVC_W0_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_09_SVC_W0_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_09_SVC_W0_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_09_SVC_W0_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_09_SVC_W0_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_09_SVC_W0_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_09_SVC_W0_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_09_SVC_W0_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_09_SVC_W0_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_09_SVC_W0_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "19_09_SVC_W0_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5212857142857142,
+        "actual": 0.5212857142857142
+      }
+    },
+    {
+      "check": "19_09_SVC_W0_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.2746587319725917,
+        "actual": 0.2746587319725917
+      }
+    },
+    {
+      "check": "19_09_SVC_W0_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.48541531801370075,
+        "actual": 0.48541531801370075
+      }
+    },
+    {
+      "check": "19_09_SVC_W0_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 43,
+        "actual": 43
+      }
+    },
+    {
+      "check": "19_09_SVC_W0_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_01_B0_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_01_B0_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_01_B0_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_01_B0_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_01_B0_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_01_B0_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_01_B0_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_01_B0_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_01_B0_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_01_B0_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_01_B0_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.4498,
+        "actual": 0.4498
+      }
+    },
+    {
+      "check": "20_01_B0_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.15298420704714788,
+        "actual": 0.15298420704714788
+      }
+    },
+    {
+      "check": "20_01_B0_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3807518372090912,
+        "actual": 0.3807518372090912
+      }
+    },
+    {
+      "check": "20_01_B0_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_02_L2_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_02_L2_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_02_L2_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_02_L2_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_02_L2_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_02_L2_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_02_L2_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_02_L2_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_02_L2_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_02_L2_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_02_L2_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.4572,
+        "actual": 0.4572
+      }
+    },
+    {
+      "check": "20_02_L2_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.16414562628941742,
+        "actual": 0.16414562628941742
+      }
+    },
+    {
+      "check": "20_02_L2_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3936447664315602,
+        "actual": 0.3936447664315602
+      }
+    },
+    {
+      "check": "20_02_L2_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_03_C100L2_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_03_C100L2_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_03_C100L2_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_03_C100L2_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_03_C100L2_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_03_C100L2_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_03_C100L2_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_03_C100L2_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_03_C100L2_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_03_C100L2_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_03_C100L2_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.4528,
+        "actual": 0.4528
+      }
+    },
+    {
+      "check": "20_03_C100L2_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.1608681814072542,
+        "actual": 0.1608681814072542
+      }
+    },
+    {
+      "check": "20_03_C100L2_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.38913828148836693,
+        "actual": 0.38913828148836693
+      }
+    },
+    {
+      "check": "20_03_C100L2_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_04_C75L2_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_04_C75L2_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_04_C75L2_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_04_C75L2_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_04_C75L2_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_04_C75L2_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_04_C75L2_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_04_C75L2_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_04_C75L2_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_04_C75L2_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_04_C75L2_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.4518666666666667,
+        "actual": 0.4518666666666667
+      }
+    },
+    {
+      "check": "20_04_C75L2_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.1594834119624534,
+        "actual": 0.1594834119624534
+      }
+    },
+    {
+      "check": "20_04_C75L2_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3888528973175921,
+        "actual": 0.3888528973175921
+      }
+    },
+    {
+      "check": "20_04_C75L2_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_05_L2_s43 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_05_L2_s43 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_05_L2_s43 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_05_L2_s43 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_05_L2_s43 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_05_L2_s43 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_05_L2_s43 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_05_L2_s43 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_05_L2_s43 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_05_L2_s43 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_05_L2_s43 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.4537333333333333,
+        "actual": 0.4537333333333333
+      }
+    },
+    {
+      "check": "20_05_L2_s43 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.1611999536328485,
+        "actual": 0.1611999536328485
+      }
+    },
+    {
+      "check": "20_05_L2_s43 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.38900183754881473,
+        "actual": 0.38900183754881473
+      }
+    },
+    {
+      "check": "20_05_L2_s43 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_06_C100L2_s43 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_06_C100L2_s43 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_06_C100L2_s43 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_06_C100L2_s43 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_06_C100L2_s43 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_06_C100L2_s43 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_06_C100L2_s43 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_06_C100L2_s43 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_06_C100L2_s43 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_06_C100L2_s43 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_06_C100L2_s43 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.4508,
+        "actual": 0.4508
+      }
+    },
+    {
+      "check": "20_06_C100L2_s43 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.160457245433496,
+        "actual": 0.160457245433496
+      }
+    },
+    {
+      "check": "20_06_C100L2_s43 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.38691238047869886,
+        "actual": 0.38691238047869886
+      }
+    },
+    {
+      "check": "20_06_C100L2_s43 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_07_C75L2_s43 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_07_C75L2_s43 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_07_C75L2_s43 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_07_C75L2_s43 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_07_C75L2_s43 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_07_C75L2_s43 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_07_C75L2_s43 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_07_C75L2_s43 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_07_C75L2_s43 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_07_C75L2_s43 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_07_C75L2_s43 reference accuracy",
+      "passed": false,
+      "detail": {
+        "reference": 0.4474,
+        "actual": 0.4474666666666667
+      }
+    },
+    {
+      "check": "20_07_C75L2_s43 reference macro_f1",
+      "passed": false,
+      "detail": {
+        "reference": 0.1598776589976087,
+        "actual": 0.16004092704503514
+      }
+    },
+    {
+      "check": "20_07_C75L2_s43 reference weighted_f1",
+      "passed": false,
+      "detail": {
+        "reference": 0.3848254040406402,
+        "actual": 0.3849442723300987
+      }
+    },
+    {
+      "check": "20_07_C75L2_s43 reference predictions",
+      "passed": false,
+      "detail": null
+    },
+    {
+      "check": "20_08_B0_s43 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_08_B0_s43 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_08_B0_s43 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_08_B0_s43 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_08_B0_s43 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_08_B0_s43 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_08_B0_s43 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_08_B0_s43 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_08_B0_s43 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_08_B0_s43 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_08_B0_s43 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.4506,
+        "actual": 0.4506
+      }
+    },
+    {
+      "check": "20_08_B0_s43 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.15668268230873444,
+        "actual": 0.15668268230873444
+      }
+    },
+    {
+      "check": "20_08_B0_s43 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.38335558742618503,
+        "actual": 0.38335558742618503
+      }
+    },
+    {
+      "check": "20_08_B0_s43 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_09_C100L2_s44 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_09_C100L2_s44 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_09_C100L2_s44 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_09_C100L2_s44 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_09_C100L2_s44 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_09_C100L2_s44 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_09_C100L2_s44 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_09_C100L2_s44 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_09_C100L2_s44 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_09_C100L2_s44 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_09_C100L2_s44 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.4514,
+        "actual": 0.4514
+      }
+    },
+    {
+      "check": "20_09_C100L2_s44 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.16138381786941913,
+        "actual": 0.16138381786941913
+      }
+    },
+    {
+      "check": "20_09_C100L2_s44 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.38877642049762734,
+        "actual": 0.38877642049762734
+      }
+    },
+    {
+      "check": "20_09_C100L2_s44 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_10_C75L2_s44 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_10_C75L2_s44 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_10_C75L2_s44 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_10_C75L2_s44 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_10_C75L2_s44 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_10_C75L2_s44 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_10_C75L2_s44 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_10_C75L2_s44 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_10_C75L2_s44 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_10_C75L2_s44 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_10_C75L2_s44 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.4498,
+        "actual": 0.4498
+      }
+    },
+    {
+      "check": "20_10_C75L2_s44 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.162923646915898,
+        "actual": 0.162923646915898
+      }
+    },
+    {
+      "check": "20_10_C75L2_s44 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.38855733043797186,
+        "actual": 0.38855733043797186
+      }
+    },
+    {
+      "check": "20_10_C75L2_s44 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_11_B0_s44 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_11_B0_s44 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_11_B0_s44 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_11_B0_s44 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_11_B0_s44 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_11_B0_s44 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_11_B0_s44 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_11_B0_s44 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_11_B0_s44 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_11_B0_s44 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_11_B0_s44 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.4502,
+        "actual": 0.4502
+      }
+    },
+    {
+      "check": "20_11_B0_s44 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.15370205028619702,
+        "actual": 0.15370205028619702
+      }
+    },
+    {
+      "check": "20_11_B0_s44 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3819044725815083,
+        "actual": 0.3819044725815083
+      }
+    },
+    {
+      "check": "20_11_B0_s44 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_12_L2_s44 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_12_L2_s44 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_12_L2_s44 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_12_L2_s44 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_12_L2_s44 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_12_L2_s44 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_12_L2_s44 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_12_L2_s44 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_12_L2_s44 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_12_L2_s44 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20_12_L2_s44 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.4547333333333333,
+        "actual": 0.4547333333333333
+      }
+    },
+    {
+      "check": "20_12_L2_s44 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.16383515311460206,
+        "actual": 0.16383515311460206
+      }
+    },
+    {
+      "check": "20_12_L2_s44 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3915972184567579,
+        "actual": 0.3915972184567579
+      }
+    },
+    {
+      "check": "20_12_L2_s44 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_01_M0_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_01_M0_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_01_M0_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_01_M0_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_01_M0_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_01_M0_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_01_M0_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_01_M0_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_01_M0_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_01_M0_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_01_M0_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.547,
+        "actual": 0.547
+      }
+    },
+    {
+      "check": "21_01_M0_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.33392393737502357,
+        "actual": 0.33392393737502357
+      }
+    },
+    {
+      "check": "21_01_M0_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5301993041668103,
+        "actual": 0.5301993041668103
+      }
+    },
+    {
+      "check": "21_01_M0_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 46,
+        "actual": 46
+      }
+    },
+    {
+      "check": "21_01_M0_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_02_A100_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_02_A100_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_02_A100_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_02_A100_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_02_A100_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_02_A100_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_02_A100_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_02_A100_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_02_A100_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_02_A100_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_02_A100_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5476666666666666,
+        "actual": 0.5476666666666666
+      }
+    },
+    {
+      "check": "21_02_A100_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.33151418278728134,
+        "actual": 0.33151418278728134
+      }
+    },
+    {
+      "check": "21_02_A100_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5297034087335669,
+        "actual": 0.5297034087335669
+      }
+    },
+    {
+      "check": "21_02_A100_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 46,
+        "actual": 46
+      }
+    },
+    {
+      "check": "21_02_A100_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_03_A100P10_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_03_A100P10_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_03_A100P10_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_03_A100P10_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_03_A100P10_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_03_A100P10_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_03_A100P10_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_03_A100P10_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_03_A100P10_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_03_A100P10_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_03_A100P10_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5476666666666666,
+        "actual": 0.5476666666666666
+      }
+    },
+    {
+      "check": "21_03_A100P10_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.33151418278728134,
+        "actual": 0.33151418278728134
+      }
+    },
+    {
+      "check": "21_03_A100P10_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5297034087335669,
+        "actual": 0.5297034087335669
+      }
+    },
+    {
+      "check": "21_03_A100P10_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 36,
+        "actual": 36
+      }
+    },
+    {
+      "check": "21_03_A100P10_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_04_P10_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_04_P10_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_04_P10_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_04_P10_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_04_P10_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_04_P10_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_04_P10_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_04_P10_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_04_P10_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_04_P10_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_04_P10_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.547,
+        "actual": 0.547
+      }
+    },
+    {
+      "check": "21_04_P10_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.33392393737502357,
+        "actual": 0.33392393737502357
+      }
+    },
+    {
+      "check": "21_04_P10_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5301993041668103,
+        "actual": 0.5301993041668103
+      }
+    },
+    {
+      "check": "21_04_P10_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 36,
+        "actual": 36
+      }
+    },
+    {
+      "check": "21_04_P10_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_05_A100_s43 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_05_A100_s43 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_05_A100_s43 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_05_A100_s43 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_05_A100_s43 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_05_A100_s43 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_05_A100_s43 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_05_A100_s43 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_05_A100_s43 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_05_A100_s43 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_05_A100_s43 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5460666666666667,
+        "actual": 0.5460666666666667
+      }
+    },
+    {
+      "check": "21_05_A100_s43 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.33864201008338757,
+        "actual": 0.33864201008338757
+      }
+    },
+    {
+      "check": "21_05_A100_s43 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5295752086889332,
+        "actual": 0.5295752086889332
+      }
+    },
+    {
+      "check": "21_05_A100_s43 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 53,
+        "actual": 53
+      }
+    },
+    {
+      "check": "21_05_A100_s43 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_06_A100P10_s43 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_06_A100P10_s43 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_06_A100P10_s43 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_06_A100P10_s43 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_06_A100P10_s43 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_06_A100P10_s43 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_06_A100P10_s43 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_06_A100P10_s43 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_06_A100P10_s43 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_06_A100P10_s43 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_06_A100P10_s43 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5460666666666667,
+        "actual": 0.5460666666666667
+      }
+    },
+    {
+      "check": "21_06_A100P10_s43 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.33864201008338757,
+        "actual": 0.33864201008338757
+      }
+    },
+    {
+      "check": "21_06_A100P10_s43 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5295752086889332,
+        "actual": 0.5295752086889332
+      }
+    },
+    {
+      "check": "21_06_A100P10_s43 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 43,
+        "actual": 43
+      }
+    },
+    {
+      "check": "21_06_A100P10_s43 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_07_P10_s43 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_07_P10_s43 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_07_P10_s43 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_07_P10_s43 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_07_P10_s43 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_07_P10_s43 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_07_P10_s43 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_07_P10_s43 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_07_P10_s43 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_07_P10_s43 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_07_P10_s43 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5444666666666667,
+        "actual": 0.5444666666666667
+      }
+    },
+    {
+      "check": "21_07_P10_s43 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3367091331608455,
+        "actual": 0.3367091331608455
+      }
+    },
+    {
+      "check": "21_07_P10_s43 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5287113284651052,
+        "actual": 0.5287113284651052
+      }
+    },
+    {
+      "check": "21_07_P10_s43 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 43,
+        "actual": 43
+      }
+    },
+    {
+      "check": "21_07_P10_s43 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_08_M0_s43 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_08_M0_s43 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_08_M0_s43 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_08_M0_s43 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_08_M0_s43 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_08_M0_s43 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_08_M0_s43 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_08_M0_s43 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_08_M0_s43 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_08_M0_s43 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_08_M0_s43 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5444666666666667,
+        "actual": 0.5444666666666667
+      }
+    },
+    {
+      "check": "21_08_M0_s43 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3367091331608455,
+        "actual": 0.3367091331608455
+      }
+    },
+    {
+      "check": "21_08_M0_s43 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5287113284651052,
+        "actual": 0.5287113284651052
+      }
+    },
+    {
+      "check": "21_08_M0_s43 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 53,
+        "actual": 53
+      }
+    },
+    {
+      "check": "21_08_M0_s43 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_09_A100P10_s44 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_09_A100P10_s44 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_09_A100P10_s44 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_09_A100P10_s44 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_09_A100P10_s44 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_09_A100P10_s44 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_09_A100P10_s44 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_09_A100P10_s44 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_09_A100P10_s44 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_09_A100P10_s44 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_09_A100P10_s44 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5446,
+        "actual": 0.5446
+      }
+    },
+    {
+      "check": "21_09_A100P10_s44 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.33035693638481367,
+        "actual": 0.33035693638481367
+      }
+    },
+    {
+      "check": "21_09_A100P10_s44 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5289881262948791,
+        "actual": 0.5289881262948791
+      }
+    },
+    {
+      "check": "21_09_A100P10_s44 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 43,
+        "actual": 43
+      }
+    },
+    {
+      "check": "21_09_A100P10_s44 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_10_P10_s44 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_10_P10_s44 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_10_P10_s44 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_10_P10_s44 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_10_P10_s44 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_10_P10_s44 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_10_P10_s44 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_10_P10_s44 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_10_P10_s44 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_10_P10_s44 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_10_P10_s44 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5425333333333333,
+        "actual": 0.5425333333333333
+      }
+    },
+    {
+      "check": "21_10_P10_s44 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.32588554846911294,
+        "actual": 0.32588554846911294
+      }
+    },
+    {
+      "check": "21_10_P10_s44 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5270238145994043,
+        "actual": 0.5270238145994043
+      }
+    },
+    {
+      "check": "21_10_P10_s44 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 41,
+        "actual": 41
+      }
+    },
+    {
+      "check": "21_10_P10_s44 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_11_M0_s44 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_11_M0_s44 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_11_M0_s44 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_11_M0_s44 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_11_M0_s44 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_11_M0_s44 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_11_M0_s44 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_11_M0_s44 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_11_M0_s44 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_11_M0_s44 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_11_M0_s44 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5425333333333333,
+        "actual": 0.5425333333333333
+      }
+    },
+    {
+      "check": "21_11_M0_s44 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.32588554846911294,
+        "actual": 0.32588554846911294
+      }
+    },
+    {
+      "check": "21_11_M0_s44 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5270238145994043,
+        "actual": 0.5270238145994043
+      }
+    },
+    {
+      "check": "21_11_M0_s44 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 51,
+        "actual": 51
+      }
+    },
+    {
+      "check": "21_11_M0_s44 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_12_A100_s44 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_12_A100_s44 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_12_A100_s44 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_12_A100_s44 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_12_A100_s44 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_12_A100_s44 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_12_A100_s44 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_12_A100_s44 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_12_A100_s44 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_12_A100_s44 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "21_12_A100_s44 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5446,
+        "actual": 0.5446
+      }
+    },
+    {
+      "check": "21_12_A100_s44 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.33035693638481367,
+        "actual": 0.33035693638481367
+      }
+    },
+    {
+      "check": "21_12_A100_s44 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5289881262948791,
+        "actual": 0.5289881262948791
+      }
+    },
+    {
+      "check": "21_12_A100_s44 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 53,
+        "actual": 53
+      }
+    },
+    {
+      "check": "21_12_A100_s44 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_01_LR_REF_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_01_LR_REF_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_01_LR_REF_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_01_LR_REF_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_01_LR_REF_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_01_LR_REF_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_01_LR_REF_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_01_LR_REF_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_01_LR_REF_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_01_LR_REF_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_01_LR_REF_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5372666666666667,
+        "actual": 0.5372666666666667
+      }
+    },
+    {
+      "check": "22_01_LR_REF_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.33575413611758476,
+        "actual": 0.33575413611758476
+      }
+    },
+    {
+      "check": "22_01_LR_REF_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5214316256837997,
+        "actual": 0.5214316256837997
+      }
+    },
+    {
+      "check": "22_01_LR_REF_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 186,
+        "actual": 186
+      }
+    },
+    {
+      "check": "22_01_LR_REF_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_02_SVC_W0_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_02_SVC_W0_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_02_SVC_W0_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_02_SVC_W0_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_02_SVC_W0_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_02_SVC_W0_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_02_SVC_W0_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_02_SVC_W0_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_02_SVC_W0_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_02_SVC_W0_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_02_SVC_W0_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5280666666666667,
+        "actual": 0.5280666666666667
+      }
+    },
+    {
+      "check": "22_02_SVC_W0_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.27539637893792385,
+        "actual": 0.27539637893792385
+      }
+    },
+    {
+      "check": "22_02_SVC_W0_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.49095686960833396,
+        "actual": 0.49095686960833396
+      }
+    },
+    {
+      "check": "22_02_SVC_W0_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 174,
+        "actual": 174
+      }
+    },
+    {
+      "check": "22_02_SVC_W0_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_03_SVC_SQRT_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_03_SVC_SQRT_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_03_SVC_SQRT_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_03_SVC_SQRT_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_03_SVC_SQRT_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_03_SVC_SQRT_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_03_SVC_SQRT_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_03_SVC_SQRT_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_03_SVC_SQRT_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_03_SVC_SQRT_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_03_SVC_SQRT_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.528,
+        "actual": 0.528
+      }
+    },
+    {
+      "check": "22_03_SVC_SQRT_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3339946349502627,
+        "actual": 0.3339946349502627
+      }
+    },
+    {
+      "check": "22_03_SVC_SQRT_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.515806809913149,
+        "actual": 0.515806809913149
+      }
+    },
+    {
+      "check": "22_03_SVC_SQRT_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 65,
+        "actual": 65
+      }
+    },
+    {
+      "check": "22_03_SVC_SQRT_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_04_SVC_W0_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_04_SVC_W0_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_04_SVC_W0_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_04_SVC_W0_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_04_SVC_W0_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_04_SVC_W0_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_04_SVC_W0_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_04_SVC_W0_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_04_SVC_W0_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_04_SVC_W0_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_04_SVC_W0_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5280666666666667,
+        "actual": 0.5280666666666667
+      }
+    },
+    {
+      "check": "22_04_SVC_W0_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.27539637893792385,
+        "actual": 0.27539637893792385
+      }
+    },
+    {
+      "check": "22_04_SVC_W0_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.49095686960833396,
+        "actual": 0.49095686960833396
+      }
+    },
+    {
+      "check": "22_04_SVC_W0_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 174,
+        "actual": 174
+      }
+    },
+    {
+      "check": "22_04_SVC_W0_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_05_SVC_SQRT_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_05_SVC_SQRT_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_05_SVC_SQRT_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_05_SVC_SQRT_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_05_SVC_SQRT_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_05_SVC_SQRT_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_05_SVC_SQRT_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_05_SVC_SQRT_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_05_SVC_SQRT_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_05_SVC_SQRT_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_05_SVC_SQRT_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.528,
+        "actual": 0.528
+      }
+    },
+    {
+      "check": "22_05_SVC_SQRT_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3339946349502627,
+        "actual": 0.3339946349502627
+      }
+    },
+    {
+      "check": "22_05_SVC_SQRT_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.515806809913149,
+        "actual": 0.515806809913149
+      }
+    },
+    {
+      "check": "22_05_SVC_SQRT_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 65,
+        "actual": 65
+      }
+    },
+    {
+      "check": "22_05_SVC_SQRT_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_06_LR_REF_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_06_LR_REF_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_06_LR_REF_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_06_LR_REF_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_06_LR_REF_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_06_LR_REF_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_06_LR_REF_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_06_LR_REF_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_06_LR_REF_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_06_LR_REF_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_06_LR_REF_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5372666666666667,
+        "actual": 0.5372666666666667
+      }
+    },
+    {
+      "check": "22_06_LR_REF_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.33575413611758476,
+        "actual": 0.33575413611758476
+      }
+    },
+    {
+      "check": "22_06_LR_REF_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5214316256837997,
+        "actual": 0.5214316256837997
+      }
+    },
+    {
+      "check": "22_06_LR_REF_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 186,
+        "actual": 186
+      }
+    },
+    {
+      "check": "22_06_LR_REF_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_07_SVC_SQRT_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_07_SVC_SQRT_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_07_SVC_SQRT_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_07_SVC_SQRT_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_07_SVC_SQRT_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_07_SVC_SQRT_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_07_SVC_SQRT_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_07_SVC_SQRT_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_07_SVC_SQRT_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_07_SVC_SQRT_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_07_SVC_SQRT_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.528,
+        "actual": 0.528
+      }
+    },
+    {
+      "check": "22_07_SVC_SQRT_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.3339946349502627,
+        "actual": 0.3339946349502627
+      }
+    },
+    {
+      "check": "22_07_SVC_SQRT_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.515806809913149,
+        "actual": 0.515806809913149
+      }
+    },
+    {
+      "check": "22_07_SVC_SQRT_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 65,
+        "actual": 65
+      }
+    },
+    {
+      "check": "22_07_SVC_SQRT_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_08_LR_REF_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_08_LR_REF_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_08_LR_REF_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_08_LR_REF_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_08_LR_REF_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_08_LR_REF_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_08_LR_REF_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_08_LR_REF_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_08_LR_REF_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_08_LR_REF_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_08_LR_REF_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5372666666666667,
+        "actual": 0.5372666666666667
+      }
+    },
+    {
+      "check": "22_08_LR_REF_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.33575413611758476,
+        "actual": 0.33575413611758476
+      }
+    },
+    {
+      "check": "22_08_LR_REF_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.5214316256837997,
+        "actual": 0.5214316256837997
+      }
+    },
+    {
+      "check": "22_08_LR_REF_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 186,
+        "actual": 186
+      }
+    },
+    {
+      "check": "22_08_LR_REF_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_09_SVC_W0_s42 completed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_09_SVC_W0_s42 specification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_09_SVC_W0_s42 artifact hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_09_SVC_W0_s42 evaluation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_09_SVC_W0_s42 prediction fingerprint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_09_SVC_W0_s42 recomputed accuracy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_09_SVC_W0_s42 recomputed macro_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_09_SVC_W0_s42 recomputed weighted_f1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_09_SVC_W0_s42 recomputed zero_recall_classes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_09_SVC_W0_s42 historical entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "22_09_SVC_W0_s42 reference accuracy",
+      "passed": true,
+      "detail": {
+        "reference": 0.5280666666666667,
+        "actual": 0.5280666666666667
+      }
+    },
+    {
+      "check": "22_09_SVC_W0_s42 reference macro_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.27539637893792385,
+        "actual": 0.27539637893792385
+      }
+    },
+    {
+      "check": "22_09_SVC_W0_s42 reference weighted_f1",
+      "passed": true,
+      "detail": {
+        "reference": 0.49095686960833396,
+        "actual": 0.49095686960833396
+      }
+    },
+    {
+      "check": "22_09_SVC_W0_s42 reference n_iter",
+      "passed": true,
+      "detail": {
+        "reference": 174,
+        "actual": 174
+      }
+    },
+    {
+      "check": "22_09_SVC_W0_s42 reference predictions",
+      "passed": true,
+      "detail": null
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "status": "complete",
+  "validation_selection": "absolute_error",
+  "new_fits": 8,
+  "split_sha256": "50258b54e8a34bc05513923682d3f8d074a68bfbdbd58d688ffbd71f6ee86821",
+  "historical": {
+    "baseline_course_aggregate_match": true,
+    "rows_checked": 15000,
+    "max_absolute_prediction_difference_years": 0.0,
+    "historical_file_sha256": "8b863e2dd50c2e3724d2f295e17fa36a0f76c6ee4d0377ac5d7c9eeb57a7a0ab"
+  },
+  "test_means": {
+    "absolute_error": {
+      "mae": 2.2615924695858616,
+      "rmse": 3.314057284864584,
+      "r2": 0.08762334937639471,
+      "n_iter": 229.0,
+      "fit_seconds": 3.4716382666666665,
+      "predict_seconds": 0.11843280000000019
+    },
+    "squared_error": {
+      "mae": 2.353254346020259,
+      "rmse": 3.2097765796512534,
+      "r2": 0.14413799288317353,
+      "n_iter": 222.0,
+      "fit_seconds": 2.4010674,
+      "predict_seconds": 0.11805646666666725
+    }
+  }
+}

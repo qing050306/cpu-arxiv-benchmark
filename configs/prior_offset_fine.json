@@ -1,0 +1,40 @@
+{
+  "protocol_version": 1,
+  "frozen_utc": "2026-12-02T15:25:45Z",
+  "source": "在主验证网格中观察到首个非零候选已超过准确率损失门槛，另作验证侧探索。先列出细网格再计算。",
+  "estimator": "课程原有平方根加权 LinearSVC",
+  "formula": "argmax_c(score_c - tau * log(n_train_c / N_train))",
+  "grid": [
+    0.0,
+    0.005,
+    0.01,
+    0.02,
+    0.03,
+    0.04,
+    0.05,
+    0.06,
+    0.07,
+    0.08,
+    0.09,
+    0.1
+  ],
+  "validation_train_size": 28000,
+  "validation_size": 7000,
+  "max_validation_correct_loss": 35,
+  "min_rare_recall_gain": 0.01,
+  "rare_class_count": 10,
+  "rare_class_definition": "学科先按当前训练侧篇数升序，再按类别编号升序，取前十。分别求每类召回率后等权平均。",
+  "selection_order": [
+    "rare_recall_desc",
+    "macro_f1_desc",
+    "correct_desc",
+    "tau_asc"
+  ],
+  "baseline_tau": 0.0,
+  "fallback_tau": 0.0,
+  "diagnostic_tau_if_rejected": 0.1,
+  "final_train_size": 35000,
+  "final_size": 15000,
+  "evaluation": "仅使用 28K/7K 的原训练与验证划分。沿用主实验的35篇和1个百分点门槛及排序规则。此探索复用参与选参的验证集，不据此重开15K评价或更改主实验选择。",
+  "timing": "同一CPU及四线程，两个预测规则共享一次训练。记录fit、打分与预测用时，报告训练秒数为共同成本。"
+}

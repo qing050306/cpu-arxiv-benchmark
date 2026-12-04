@@ -1,0 +1,62 @@
+{
+  "candidate_seed": 17,
+  "adopted_seed": 42,
+  "checks": {
+    "mu42_below_median": false,
+    "mu_candidate_gt_mu42": true,
+    "ari_candidate_42_lt_0_9": true,
+    "q_candidate_ge_q42": true
+  },
+  "mu42": 0.6745064252840661,
+  "mu_medoid": 0.6965841499818448,
+  "mu_median": 0.671610081501459,
+  "mu42_rank_descending": 9,
+  "mu42_weak_percentile": 60.0,
+  "count_mu_below_42": 11,
+  "count_mu_equal_42": 1,
+  "candidate_vs_42_ari": 0.7126263782915787,
+  "q_42": 0.7949586414567565,
+  "q_medoid": 0.7987964200083773,
+  "pair_ari_mean": 0.6640582440409702,
+  "pair_ari_min": 0.5296736323578825,
+  "worst_seed_pair": [
+    0,
+    12
+  ],
+  "q_range": 0.004845425005175152,
+  "q_range_pct_of_abs_q42": 0.609519131246368,
+  "q_range_below_0_3pct": false,
+  "formation_spreads": {
+    "q_all": {
+      "count": 20.0,
+      "mean": 0.796151680785801,
+      "std": 0.0011894377281599605,
+      "min": 0.7939509950032021,
+      "25%": 0.7953080127528523,
+      "50%": 0.7962621643566561,
+      "75%": 0.7969299717483798,
+      "max": 0.7987964200083773
+    },
+    "groups_all": {
+      "count": 20.0,
+      "mean": 1624.65,
+      "std": 2.518876106938422,
+      "min": 1620.0,
+      "25%": 1623.5,
+      "50%": 1625.0,
+      "75%": 1626.0,
+      "max": 1629.0
+    },
+    "groups_giant": {
+      "count": 20.0,
+      "mean": 55.65,
+      "std": 2.5188761069384227,
+      "min": 51.0,
+      "25%": 54.5,
+      "50%": 56.0,
+      "75%": 57.0,
+      "max": 60.0
+    }
+  },
+  "frozen_before_extra_seeds_utc": "2026-12-04T19:50:53.892013+00:00"
+}

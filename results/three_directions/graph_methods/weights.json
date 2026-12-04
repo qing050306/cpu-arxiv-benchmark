@@ -1,0 +1,22 @@
+{
+  "triangles": 10528,
+  "closed_edges": 15740,
+  "closed_fraction": 0.45747834679997673,
+  "giant_closed_edges": 15154,
+  "giant_closed_fraction": 0.4862974135164624,
+  "raw_overlap_nonzero_median": 0.5,
+  "max_common_neighbors": 156,
+  "normalized_weight_mean": 1.0,
+  "weight_quantiles": {
+    "0": 0.8963756825998052,
+    "0.25": 0.8963756825998052,
+    "0.5": 0.8963756825998052,
+    "0.75": 1.0756508191197662,
+    "0.9": 1.2325165635747322,
+    "0.95": 1.3445635238997078,
+    "0.99": 1.3445635238997078,
+    "1": 1.3445635238997078
+  },
+  "weight_ge_1_10_fraction": 0.23597628320641748,
+  "weight_ge_1_25_fraction": 0.09754112654769517
+}

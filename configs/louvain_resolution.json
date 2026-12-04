@@ -1,0 +1,14 @@
+{
+  "baseline_trial": "12_01_LOUVAIN_s42",
+  "parameter": "resolution",
+  "schedule": [
+    {"seed": 42, "order": [1.0, 0.5, 1.5, 2.0]},
+    {"seed": 43, "order": [0.5, 1.5, 2.0, 1.0]},
+    {"seed": 44, "order": [1.5, 2.0, 1.0, 0.5]}
+  ],
+  "question": "Does changing the partition resolution change the structure of the large connected component, and how does that trade off against classic modularity and agreement across seeds?",
+  "selection": "For classic modularity on this graph, report the resolution with the greatest mean Q evaluated at gamma=1 across the three fixed seeds. Break an exact tie by proximity to the original resolution 1. Report coarser and finer alternatives separately by their observed community sizes and internal edge fraction. These comparisons describe the same fixed graph.",
+  "stability": "Pairwise adjusted Rand index between random seeds at each resolution on all nodes and independently on the giant connected component. The three pairwise observations share runs.",
+  "timing": "perf_counter elapsed wall seconds for NetworkX louvain_communities alone; graph preparation and post-fit metrics are timed separately. Fits run sequentially. No supervised training, prediction or academic subject labels are used.",
+  "reference_sha256_sorted_node_min_member_pairs": "7379ed38549a5660754986884ab264508492f1eb67e61d58fc42e2a969df2aea"
+}

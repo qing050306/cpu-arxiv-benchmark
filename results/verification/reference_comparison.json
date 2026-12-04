@@ -1,0 +1,536 @@
+{
+  "passed": true,
+  "integrity_checks_passed": 898,
+  "integrity_checks_total": 898,
+  "trials_passed": 102,
+  "trials_total": 102,
+  "trials_with_exact_predictions": 94,
+  "trials_with_documented_tie": 1,
+  "policy": "Exact classification predictions except the supplied rational-probability tie; all other rows must restore the historical hash. No timing matching and no score-only relaxation.",
+  "trials": [
+    {
+      "trial_id": "06_01_J1_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "06_02_J2_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "06_03_J4_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "07_01_M0_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "08_01_LR_REF_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "09_01_J1_s42",
+      "passed": true,
+      "match": "exact_with_numeric_tolerance"
+    },
+    {
+      "trial_id": "09_02_J2_s42",
+      "passed": true,
+      "match": "exact_with_numeric_tolerance"
+    },
+    {
+      "trial_id": "09_03_J4_s42",
+      "passed": true,
+      "match": "exact_with_numeric_tolerance"
+    },
+    {
+      "trial_id": "10_01_T1_s42",
+      "passed": true,
+      "match": "exact_with_numeric_tolerance"
+    },
+    {
+      "trial_id": "10_02_T2_s42",
+      "passed": true,
+      "match": "exact_with_numeric_tolerance"
+    },
+    {
+      "trial_id": "10_03_T4_s42",
+      "passed": true,
+      "match": "exact_with_numeric_tolerance"
+    },
+    {
+      "trial_id": "11_01_FULL_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "12_01_LOUVAIN_s42",
+      "passed": true,
+      "match": "exact_with_numeric_tolerance"
+    },
+    {
+      "trial_id": "13_01_B0_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "13_02_T75_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "13_03_L2_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "13_04_L1_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "13_05_D20_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "14_01_B0_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "14_02_T75_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "14_03_L2_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "14_04_D20_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "14_05_C75L2_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "14_06_C100L2_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "14_07_L2_s43",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "14_08_D20_s43",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "14_09_C75L2_s43",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "14_10_C100L2_s43",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "14_11_B0_s43",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "14_12_T75_s43",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "14_13_C75L2_s44",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "14_14_C100L2_s44",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "14_15_B0_s44",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "14_16_T75_s44",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "14_17_L2_s44",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "14_18_D20_s44",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "15_01_M0_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "15_02_LR10_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "15_03_BS512_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "15_04_A100_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "15_05_P10_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "16_01_M0_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "16_02_A100_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "16_03_P10_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "16_04_A100P10_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "16_05_A100_s43",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "16_06_P10_s43",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "16_07_A100P10_s43",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "16_08_M0_s43",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "16_09_P10_s44",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "16_10_A100P10_s44",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "16_11_M0_s44",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "16_12_A100_s44",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "17_01_LR_REF_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "17_02_SVC_C0p01_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "17_03_SVC_C0p1_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "17_04_SVC_C1_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "18_01_W0_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "18_02_W_SQRT_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "18_03_W_BAL_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "19_01_LR_REF_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "19_02_SVC_W0_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "19_03_SVC_SQRT_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "19_04_SVC_W0_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "19_05_SVC_SQRT_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "19_06_LR_REF_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "19_07_SVC_SQRT_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "19_08_LR_REF_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "19_09_SVC_W0_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "20_01_B0_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "20_02_L2_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "20_03_C100L2_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "20_04_C75L2_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "20_05_L2_s43",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "20_06_C100L2_s43",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "20_07_C75L2_s43",
+      "passed": true,
+      "match": "documented_exact_probability_tie",
+      "tie": {
+        "local_reconstruction": true,
+        "exact_probability_verified": true
+      },
+      "actual_metrics": {
+        "accuracy": 0.4474666666666667,
+        "macro_f1": 0.16004092704503514,
+        "weighted_f1": 0.3849442723300987
+      },
+      "historical_metrics": {
+        "accuracy": 0.4474,
+        "macro_f1": 0.1598776589976087,
+        "weighted_f1": 0.3848254040406402
+      }
+    },
+    {
+      "trial_id": "20_08_B0_s43",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "20_09_C100L2_s44",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "20_10_C75L2_s44",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "20_11_B0_s44",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "20_12_L2_s44",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "21_01_M0_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "21_02_A100_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "21_03_A100P10_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "21_04_P10_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "21_05_A100_s43",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "21_06_A100P10_s43",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "21_07_P10_s43",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "21_08_M0_s43",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "21_09_A100P10_s44",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "21_10_P10_s44",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "21_11_M0_s44",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "21_12_A100_s44",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "22_01_LR_REF_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "22_02_SVC_W0_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "22_03_SVC_SQRT_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "22_04_SVC_W0_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "22_05_SVC_SQRT_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "22_06_LR_REF_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "22_07_SVC_SQRT_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "22_08_LR_REF_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    },
+    {
+      "trial_id": "22_09_SVC_W0_s42",
+      "passed": true,
+      "match": "exact_predictions"
+    }
+  ]
+}

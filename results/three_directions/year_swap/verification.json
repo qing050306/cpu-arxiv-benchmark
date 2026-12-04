@@ -1,0 +1,150 @@
+{
+  "scope": "Archived four-way CPU settings; same outer inputs, model-specific fitting and parallel implementations.",
+  "status": "verified",
+  "split_summary": "outputs/step04_preprocessing/20261102T155449747985Z/summary.json",
+  "split_indices_sha256": "50258b54e8a34bc05513923682d3f8d074a68bfbdbd58d688ffbd71f6ee86821",
+  "rowwise_node_id_and_true_year_match": true,
+  "distinct_test_papers": 15000,
+  "common_input_features": "128 raw float32 paper features; year excluded",
+  "outer_train_papers": 35000,
+  "model_seed": 42,
+  "rf_parallelism": "n_jobs=4; native thread limit=1",
+  "hgb_parallelism": "OpenMP=4; BLAS=1",
+  "rf_training": "35,000 available for bootstrapping individual trees",
+  "hgb_training": "31,500 for tree fitting; 3,500 for native early stopping",
+  "timing": "Single original fit and prediction per four-way setting; no retraining or new timings.",
+  "prediction_paths": [
+    "outputs/step09_rf_regression_baseline/20261102T164252071873Z/test_predictions_njobs4.csv",
+    "outputs/step10_hgbr_baseline/20261102T165714195789Z/test_predictions_threads4.csv"
+  ],
+  "historical_metric_paths": [
+    "outputs/step09_rf_regression_baseline/20261102T164252071873Z/metrics.csv",
+    "outputs/step10_hgbr_baseline/20261102T165714195789Z/metrics.csv"
+  ],
+  "overall_metrics": [
+    {
+      "year_band": "all",
+      "model": "RandomForestRegressor",
+      "n": 15000,
+      "mae_years": 2.3813607744600356,
+      "rmse_years": 3.221006966152566,
+      "r2_within_group": 0.13813852496818724,
+      "mean_prediction_minus_true_years": -0.07279921158036994,
+      "archived_fit_seconds": 20.336891899999983,
+      "archived_predict_seconds": 0.15315069999999764
+    },
+    {
+      "year_band": "all",
+      "model": "HistGradientBoostingRegressor",
+      "n": 15000,
+      "mae_years": 2.353254346020259,
+      "rmse_years": 3.2097765796512534,
+      "r2_within_group": 0.14413799288317353,
+      "mean_prediction_minus_true_years": -0.02082099667658716,
+      "archived_fit_seconds": 3.755007599999999,
+      "archived_predict_seconds": 0.1461913999999993
+    }
+  ],
+  "hgb_minus_rf": {
+    "mae_years": -0.02810642843977673,
+    "rmse_years": -0.011230386501312584,
+    "r2_within_group": 0.0059994679149862895,
+    "archived_fit_seconds": -16.581884299999984,
+    "archived_predict_seconds": -0.006959299999998336
+  },
+  "paired_absolute_error_comparison": {
+    "hgb_closer": 7944,
+    "rf_closer": 7056,
+    "ties_within_1e_minus_9_years": 0
+  },
+  "by_year_group": [
+    {
+      "year_band": "1993-2009",
+      "model": "RandomForestRegressor",
+      "n": 817,
+      "mae_years": 8.849742154147714,
+      "rmse_years": 9.417983911727726,
+      "r2_within_group": -8.918933324377855,
+      "mean_prediction_minus_true_years": 8.849742154147714,
+      "archived_fit_seconds": null,
+      "archived_predict_seconds": null
+    },
+    {
+      "year_band": "1993-2009",
+      "model": "HistGradientBoostingRegressor",
+      "n": 817,
+      "mae_years": 8.650776840003182,
+      "rmse_years": 9.265879567697947,
+      "r2_within_group": -8.601130768782179,
+      "mean_prediction_minus_true_years": 8.650776840003182,
+      "archived_fit_seconds": null,
+      "archived_predict_seconds": null
+    },
+    {
+      "year_band": "2010-2014",
+      "model": "RandomForestRegressor",
+      "n": 2789,
+      "mae_years": 2.944390294973453,
+      "rmse_years": 3.3136919224642205,
+      "r2_within_group": -5.182764730052256,
+      "mean_prediction_minus_true_years": 2.932552184529326,
+      "archived_fit_seconds": null,
+      "archived_predict_seconds": null
+    },
+    {
+      "year_band": "2010-2014",
+      "model": "HistGradientBoostingRegressor",
+      "n": 2789,
+      "mae_years": 2.9224429829399243,
+      "rmse_years": 3.3290612978789578,
+      "r2_within_group": -5.240250823962612,
+      "mean_prediction_minus_true_years": 2.8577485147016537,
+      "archived_fit_seconds": null,
+      "archived_predict_seconds": null
+    },
+    {
+      "year_band": "2015-2017",
+      "model": "RandomForestRegressor",
+      "n": 4416,
+      "mae_years": 0.987210122214576,
+      "rmse_years": 1.2240366126530229,
+      "r2_within_group": -1.3463379777505255,
+      "mean_prediction_minus_true_years": -0.13308930698883434,
+      "archived_fit_seconds": null,
+      "archived_predict_seconds": null
+    },
+    {
+      "year_band": "2015-2017",
+      "model": "HistGradientBoostingRegressor",
+      "n": 4416,
+      "mae_years": 1.1262476868103357,
+      "rmse_years": 1.405540539191864,
+      "r2_within_group": -2.0937734339393166,
+      "mean_prediction_minus_true_years": -0.07187673415298756,
+      "archived_fit_seconds": null,
+      "archived_predict_seconds": null
+    },
+    {
+      "year_band": "2018-2020",
+      "model": "RandomForestRegressor",
+      "n": 6978,
+      "mae_years": 2.2812765612756265,
+      "rmse_years": 2.5651603318873306,
+      "r2_within_group": -14.985679244627994,
+      "mean_prediction_minus_true_years": -2.2805091969953897,
+      "archived_fit_seconds": null,
+      "archived_predict_seconds": null
+    },
+    {
+      "year_band": "2018-2020",
+      "model": "HistGradientBoostingRegressor",
+      "n": 6978,
+      "mae_years": 2.164936550250414,
+      "rmse_years": 2.532723453312533,
+      "r2_within_group": -14.583952218516298,
+      "mean_prediction_minus_true_years": -2.1543210917046043,
+      "archived_fit_seconds": null,
+      "archived_predict_seconds": null
+    }
+  ]
+}

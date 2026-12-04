@@ -1,0 +1,12 @@
+{
+  "partitions_checked": 25,
+  "q_max_error": 3.186340080674199e-14,
+  "paired_ari_values_checked": 200,
+  "ari_max_error": 0.0,
+  "all_centralities_medoid_and_adoption_reproduced": true,
+  "candidate": 17,
+  "adopted": 42,
+  "node_jaccard_count": 15088,
+  "jaccard_max_error": 0.0,
+  "method": "Original directed edge snapshot, independent edge/degrees modularity, pair-count ARI and contingency-overlap Jaccard."
+}

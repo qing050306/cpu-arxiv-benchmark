@@ -1,0 +1,39 @@
+{
+  "protocol_version": 1,
+  "frozen_utc": "2026-12-02T15:22:16Z",
+  "source": "天研建议按训练先验移动分类决策得分。本实验在扫描前确定网格、阈值及并列时的选择规则。",
+  "estimator": "课程原有平方根加权 LinearSVC",
+  "formula": "argmax_c(score_c - tau * log(n_train_c / N_train))",
+  "grid": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "validation_train_size": 28000,
+  "validation_size": 7000,
+  "max_validation_correct_loss": 35,
+  "min_rare_recall_gain": 0.01,
+  "rare_class_count": 10,
+  "rare_class_definition": "学科先按当前训练侧篇数升序，再按类别编号升序，取前十。分别求每类召回率后等权平均。",
+  "selection_order": [
+    "rare_recall_desc",
+    "macro_f1_desc",
+    "correct_desc",
+    "tau_asc"
+  ],
+  "baseline_tau": 0.0,
+  "fallback_tau": 0.0,
+  "diagnostic_tau_if_rejected": 0.1,
+  "final_train_size": 35000,
+  "final_size": 15000,
+  "evaluation": "沿用旧版使用过的外层测试集，固定验证选择以后只评估基线与冻结值。若没有正偏移达标，正式方案保留零偏移；仅对预先指定的最小非零偏移 0.1 作失败对照，无论测试表现如何均不改变选择。",
+  "timing": "同一CPU及四线程，两个预测规则共享一次训练。记录fit、打分与预测用时，报告训练秒数为共同成本。"
+}

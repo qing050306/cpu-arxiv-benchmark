@@ -1,0 +1,45 @@
+{
+  "frozen_utc": "2026-12-04T19:45:06Z",
+  "design": "平方损失HGBR的折外线性重标定，唯一改动为在全28K拟合的原预测上应用线性映射。固定验证集设计，不选择候选或曲线形式。",
+  "split_sha256": "50258b54e8a34bc05513923682d3f8d074a68bfbdbd58d688ffbd71f6ee86821",
+  "history_validation_npz_sha256": "ded7836c7fa0f93b1b9277d4fa080870099bb734e26dfcb2a1db5c1e6eddada0",
+  "source_model": "runs/year_loss/protocol.json 的 course_parameters，由 scripts/tune_year_loss.py 生成。种子 42，OpenMP=4、BLAS=1；平方损失、内部早停比例 10%、等待 20 轮、最多 300 轮。",
+  "folds": {
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 42,
+    "regressor_seed": 42,
+    "outer_train_n": 28000,
+    "fold_training_n": 22400,
+    "fold_predicted_n": 5600,
+    "external_validation_n": 7000
+  },
+  "alignment": "按历史准备目录中tuning_train与validation的节点行号切片。只取28K和7K，15K历史测试不读取不评估。7K历史上用于损失与其他方案比较，此处只作固定验证，不是此前从未使用过的盲测。",
+  "fit": "在全部28K的折外(yhat,y)上普通最小二乘拟合a,b，验证仅把同一原始预测送入两条规则。b>0才作为单调规则，有条件算法失败时保留恒等预测。",
+  "eras": [
+    "<=2009",
+    "2010-2014",
+    "2015-2017",
+    ">=2018"
+  ],
+  "resampling": {
+    "validation_seed": 12041,
+    "conditional_slope_seed": 12042,
+    "bootstrap_replicates": 2000,
+    "method": "按论文有放回重抽，两个方案共享完全相同的行；95%取百分位区间。各年代统计在同一次整批重抽内计算。斜率按固定OOF预测–标签对重抽，不重训折模型；不覆盖估计基模型和选择划分的额外不确定性。"
+  },
+  "diagnostics": {
+    "metrics": "验证集和四年代的MAE、RMSE、有符号偏差(pred−true)、绝对偏差，以及四年代绝对偏差和及均值，均列出本地校正相对于原模型的差及条件区间；组内支持数量固定展示。",
+    "fold_slopes": "按每折留出5600例单独估算诊断斜率及截距，并报告b在1两侧的分布。",
+    "oldest": "仅OOF诊断，按(真实年份,节点ID)升序剔除最老280篇后重估a,b。边界年份并列通过节点号打破；诊断不参与规则选择。",
+    "conditional_residuals": "用OOF预测年份五分位区间查看平均残差；按真实年份分组的偏差不能推出以预测为条件的斜率方向。"
+  },
+  "anchors": {
+    "mae_square": 2.3909,
+    "mae_absolute": 2.2951,
+    "rmse_square": 3.2752,
+    "rmse_absolute": 3.374
+  },
+  "decision": "依天研列出的标准描述所有验证结果，即使OOF斜率较接近1也继续完成事先约定的诊断。b的条件95%区间含1或|b−1|<0.02、验证MAE未达到2.2951或其相对平方基线差的95%区间含0，均为其放弃依据。RMSE达到或高于3.3740视为达到给定不利参照。晚期与早期抵消和跨折不稳定作方向性检查，不引入事后阈值。b≈1不代表权重或非线性方法一定无效。",
+  "timing": "五个顺序OOF基模型分别记录fit及留出预测时间，计入折外预测的整段时间、OLS拟合、正式28K基模型和7K预测、单次变换及重复中位数。额外建模耗时=OOF全过程+OLS拟合；报告运行、bootstrap、数据核验开销另计。"
+}

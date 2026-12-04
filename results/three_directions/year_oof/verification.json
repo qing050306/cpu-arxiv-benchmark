@@ -1,0 +1,11 @@
+{
+  "verified": true,
+  "oof_unique_rows": 28000,
+  "historical_validation_rows_reproduced_exactly": 7000,
+  "fold_complements_verified": 5,
+  "metric_rows_verified": 22,
+  "bootstrap_replicates_per_check": 2000,
+  "conditional_slope_ci_verified": true,
+  "validation_metric_ci_verified": true,
+  "checks": "Independent centered least-squares and multiplicity-weighted resampling; no model training or outer test input."
+}

@@ -1,0 +1,80 @@
+{
+  "formation_seeds": [
+    42,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "local_extra_validation_seeds": [
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "methods": "NetworkX 3.2.1, original graph order, unit weights, gamma=1, threshold 1e-7; full original graph for Q, sorted nodes of original largest connected component for ARI.",
+  "candidate": "Maximize mean ARI to the other 19 formation runs, computed without the diagonal. Exact ties prefer larger full-graph Q, then smaller seed.",
+  "strict_adoption": "All required: mu(42) strictly below median formation centrality, candidate mu strictly higher than mu(42), ARI(candidate,42)<0.90, Q(candidate)>=Q(42). If any fails, keep 42. Prioritize the explicit retention table over the later optional 1-SD relaxation.",
+  "q_spread": "100*(max Q - min Q)/abs(Q42); compare against 0.30 percent. Platform did not quantify 'low ARI' or 'large jumps in k', so report ARI and both community count distributions without inventing numeric gates. Q standard deviation reported only descriptively.",
+  "percentile": "Weak empirical percentile = 100*count(mu<=mu42)/20; also report descending rank and below/equal counts.",
+  "new_seed_check": "Freeze seed, Q and decision before running five additional local seeds. Report each held-out partition's ARI to candidate and to 42 on the giant and their paired difference. These additional seeds assess algorithm randomness on the fixed graph and never participate in selection.",
+  "node_stability": "For each giant-component node, compare its community under candidate with its community in every other formation partition using intersection/union of node sets. Average its 19 Jaccards. Exclude candidate self-comparison. Report distribution and fixed descriptive intervals [0,.5),[.5,.75),[.75,.9),[.9,1]; local per-node records only.",
+  "timing": "Single-thread sequential wall time. Report baseline fit+score/check, 19 extra fits and accompanying scores, 190 formation ARIs, selection, 5 held-out fits and scores, 10 held-out ARI calls, node Jaccard analysis and overall elapsed separately.",
+  "frozen_utc_before_runs": "2026-12-04T19:49:57.343028+00:00",
+  "params": {
+    "weight": "weight",
+    "resolution": 1,
+    "threshold": 1e-07,
+    "seed": 42
+  },
+  "python_versions": {
+    "python": "3.9.23",
+    "platform": "Windows",
+    "machine": "AMD64",
+    "logical_cpus": 20,
+    "packages": {
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scipy": "1.13.1",
+      "scikit-learn": "1.6.1",
+      "networkx": "3.2.1",
+      "threadpoolctl": "3.6.0",
+      "matplotlib": "3.9.4"
+    }
+  },
+  "thread_status": {
+    "openblas": {
+      "num_threads": 1,
+      "configuration": "OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=128"
+    },
+    "effective_openmp_threads": 1,
+    "pools": [
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "version": null,
+        "prefix": "vcomp"
+      }
+    ]
+  },
+  "baseline_sha256_expected": "7379ed38549a5660754986884ab264508492f1eb67e61d58fc42e2a969df2aea",
+  "runner_sha256": "b1fd055e111e1c9c62e7e2d65f004bd293394dd7173c0c0a09518f65fe43e16b",
+  "graph_and_Q_source_sha256": "000e86f17a3b1335ade846a8986d6802d79be45d24a4eacafb7ae0abbeb4c7f4"
+}

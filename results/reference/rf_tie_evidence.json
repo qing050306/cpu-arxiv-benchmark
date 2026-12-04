@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "trial_id": "20_07_C75L2_s43",
+  "class_count": 40,
+  "n_estimators": 75,
+  "config_sha256": "a9fbd6855efb12a45e563c0ea2b2359a1c4c12c0a6bf54228330751d07b1fc71",
+  "split_sha256": "50258b54e8a34bc05513923682d3f8d074a68bfbdbd58d688ffbd71f6ee86821",
+  "spec_sha256": "c6c4d0edd3aeddfda73126850d01531de47983f8c72a931ca928010498e43447",
+  "tree_statistics_sha256": "f22cfcf298f6a557ddc19f5a18ac096070a87fb6cc36e4998610d0b26841fc4a",
+  "historical_prediction_sha256": "794813862908fc2ca97ab980a3a3ef7939808ba4c6f714116815b107b24a1301",
+  "local_reconstruction": true,
+  "alternate_prediction_sha256": "e07f1bb025b4c5d3ad02a9f8e5debe18b2eb748ee382a68a22770d45ce68d675"
+}

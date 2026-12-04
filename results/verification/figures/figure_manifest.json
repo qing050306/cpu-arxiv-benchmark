@@ -1,0 +1,11 @@
+{
+  "source": "summary/grouped_metrics.csv",
+  "source_sha256": "b31ab68f860db2a2eee378ec016de7421b58b345b8796820fd36e4faf8a3d58b",
+  "artifacts": {
+    "final_comparison.png": "77f9e498b1a2d3cb8dc193d9541cc8fab925a34f59b7cb9958b4f4ffcf446733",
+    "final_comparison.svg": "0387ace12253f9636d1ba2c13ee3b7dfd41612db1eaabaec648244a2619f6e29",
+    "final_comparison_data.csv": "56d7bf6b6d2e2ffc834a7d5f2a21a37cd03e16e4fc285753e81de36a9c8b54a6"
+  },
+  "error_bars": "sample standard deviation, ddof=1",
+  "runs_per_configuration": 3
+}

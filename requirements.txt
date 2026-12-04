@@ -1,0 +1,10 @@
+# Alternative pip installation. Exact Windows native-library reproduction uses
+# environments/win-64.lock.txt instead.
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.2.3
+scikit-learn==1.6.1
+networkx==3.2.1
+matplotlib==3.9.4
+threadpoolctl==3.6.0
+joblib==1.5.1
